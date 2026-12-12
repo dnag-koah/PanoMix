@@ -50,6 +50,8 @@ Images are **not** redistributed. Download them from the original datasets and p
 | `data/pandora/PANDORA` | PANDORA (Xu et al., ECCV 2022) |
 | `data/panoworld_img/images` | PanoWorld data, https://huggingface.co/datasets/wcccp/Pano_dataset (`mix/fetch_panoworld.py`) |
 
+Trained weights (verifier LoRA adapter for Qwen3-VL-4B-Instruct and the fine-tuned Grounding DINO-tiny) are on Zenodo: https://doi.org/10.5281/zenodo.25119689. Unzip them into `train/ckpt/` as `qwen_verify_v2_lora/` and `gdino_mix/` (see the README there).
+
 Then, e.g. for S1 (shell scripts assume a Linux GPU server; edit the paths at their top):
 
 ```bash
