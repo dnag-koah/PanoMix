@@ -1,0 +1,11 @@
+{
+  "title": "PanoMix: benchmark, detect-then-verify pipeline and end-to-end baselines for language-guided object search in 360-degree panoramas (ICAART 2027)",
+  "description": "Code, PanoMix annotations, cached parser outputs and per-command predictions for the ICAART 2027 paper \"Detect-then-Verify versus End-to-End Models for Language-Guided Object Search in 360-Degree Panoramas\". No images are included; see README.md.",
+  "upload_type": "software",
+  "creators": [
+    {"name": "Nguyen, Hoang-Dang-Khoa", "affiliation": "University of Science, Vietnam National University, Ho Chi Minh City", "orcid": "0009-0004-5969-5158"},
+    {"name": "Cao, Xuan-Nam", "affiliation": "University of Science, Vietnam National University, Ho Chi Minh City", "orcid": "0000-0002-3614-7982"}
+  ],
+  "license": "MIT",
+  "keywords": ["panoramic images", "visual grounding", "object search", "vision-language models", "benchmark"]
+}
