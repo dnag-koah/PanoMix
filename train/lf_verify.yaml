@@ -1,0 +1,33 @@
+# Task 2B.5 bước 6: LoRA Qwen3-VL-4B làm verifier (LLaMA-Factory 0.9.5, env riêng ~/work/env-lf).
+#   llamafactory-cli train train/lf_verify.yaml
+# Dữ liệu: python train/verify_data.py --fast (train/verify/{train,dev}.json). Chọn checkpoint: train/lf_verify_pick.sh.
+model_name_or_path: Qwen/Qwen3-VL-4B-Instruct
+template: qwen3_vl_nothink
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_rank: 16
+lora_target: all
+freeze_vision_tower: true
+dataset_dir: train/verify
+media_dir: .
+dataset: verify_train
+image_max_pixels: 147456  # tile 384x384 của verify.tiles, không phóng to
+cutoff_len: 4096
+preprocessing_num_workers: 8
+dataloader_num_workers: 4
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+gradient_checkpointing: true
+learning_rate: 1.0e-4
+lr_scheduler_type: cosine
+warmup_ratio: 0.03
+num_train_epochs: 1.0
+bf16: true
+seed: 0
+logging_steps: 20
+save_strategy: steps
+save_steps: 500
+save_only_model: true
+output_dir: train/ckpt/qwen_verify_lora
+report_to: none

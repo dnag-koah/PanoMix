@@ -1,0 +1,10805 @@
+{
+ "rows": [
+  {
+   "id": "eagle_test_000198",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      122.0,
+      27.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000216",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -149.0,
+      -6.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000021",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -159.0,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000133",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -60.0,
+      -27.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000262",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000249",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -17.099999999999994,
+      -36.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000208",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -120.0,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000156",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -120.0,
+      -11.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000245",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.5,
+      40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000184",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      119.0,
+      -22.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000299",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      11.800000000000011,
+      -36.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000112",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -27.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000259",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      27.0,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000072",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000145",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      20.0,
+      15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000347",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -167.0,
+      -9.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000049",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -35.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000317",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      130.0,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000129",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.199999999999989,
+      -36.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000273",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      -45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000309",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -154.0,
+      -12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000076",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000159",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -14.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000051",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000038",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      13.199999999999989,
+      -39.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000170",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      30.0,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000242",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -120.0,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000287",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -27.0,
+      -32.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000052",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.800000000000011,
+      -42.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000182",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -40.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000223",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -111.0,
+      -27.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000162",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -136.0,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000313",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      -38.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000105",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      50.0,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000283",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -60.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000352",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000227",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      50.0,
+      -45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000267",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000134",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000032",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -130.0,
+      28.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000281",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -129.0,
+      -42.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000008",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -70.0,
+      -17.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000048",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -52.8,
+      -27.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000205",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      -45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000001",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -120.0,
+      11.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000314",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -60.0,
+      -34.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000253",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000171",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -120.0,
+      1.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000125",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.800000000000011,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000167",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -159.0,
+      -25.5,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000033",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -57.0,
+      -34.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000098",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      119.0,
+      20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000291",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000114",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000123",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      50.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000073",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -144.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000279",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -122.0,
+      -6.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000230",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      60.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000047",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      -28.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000042",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000164",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -120.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000261",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      60.0,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000251",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000056",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000155",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.199999999999989,
+      -42.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000326",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -64.0,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000150",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000064",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000320",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -115.0,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000328",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      80.0,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000277",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000327",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -142.0,
+      -16.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000292",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000148",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -120.0,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000228",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.800000000000011,
+      30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000302",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.800000000000011,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000360",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -59.0,
+      -36.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000163",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -148.0,
+      42.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000124",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000149",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      50.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000095",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -136.0,
+      11.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000097",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000096",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      40.0,
+      25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000017",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -56.0,
+      27.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000322",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      20.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000244",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -120.0,
+      -46.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000036",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      60.0,
+      -38.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000046",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      80.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000067",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      130.0,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000077",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -50.0,
+      -39.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000020",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      45.0,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000301",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -36.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000201",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -129.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000142",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -115.0,
+      40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000121",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      40.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000111",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      154.0,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000215",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      13.800000000000011,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000141",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000231",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -117.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000315",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      40.80000000000001,
+      -34.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000183",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      -17.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000043",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      -39.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000311",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -37.0,
+      -27.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000060",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -15.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000250",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -119.0,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000151",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      46.0,
+      -38.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000329",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -12.0,
+      -37.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000086",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.800000000000011,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000217",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -160.0,
+      -17.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000344",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -32.0,
+      -21.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000063",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      66.80000000000001,
+      -42.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000005",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000188",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      162.0,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000070",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -50.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000030",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.800000000000011,
+      -38.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000181",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      20.0,
+      -45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000057",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000278",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      -38.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000204",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.5,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000044",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      -45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000350",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -31.0,
+      -32.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000110",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      76.0,
+      20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000209",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.199999999999989,
+      -36.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000016",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -119.0,
+      -12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000026",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -112.0,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000268",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      50.0,
+      -42.5,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000336",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -139.0,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000219",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      4.5,
+      -1.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000179",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      139.0,
+      -42.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000275",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      40.0,
+      -27.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000012",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      -38.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000210",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      76.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000147",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.199999999999989,
+      -32.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000295",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -30.0,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000137",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000296",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      17.0,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000175",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -49.0,
+      -28.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000019",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.800000000000011,
+      -39.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000007",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      159.0,
+      -36.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000321",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -34.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000324",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -124.0,
+      -27.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000298",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000353",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -111.0,
+      -38.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000213",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -129.0,
+      52.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000333",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -109.1,
+      -10.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000031",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -140.7,
+      -34.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000101",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.199999999999989,
+      -37.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000024",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -120.8,
+      -38.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000280",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -60.0,
+      20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000246",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -105.0,
+      26.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000010",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -59.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000218",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -10.199999999999989,
+      -36.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000006",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -80.0,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000050",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -130.0,
+      -42.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000318",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000351",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -110.0,
+      -32.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000221",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      50.0,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000306",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      170.0,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000054",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -112.0,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000187",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000237",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      15.0,
+      50.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000174",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -60.0,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000354",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      66.80000000000001,
+      30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000140",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -119.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000109",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      27.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000338",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000236",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -129.0,
+      32.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000272",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -152.8,
+      -36.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000018",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      16.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000356",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      60.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000330",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -130.0,
+      -12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000166",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000078",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000090",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -66.0,
+      -40.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000349",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      -39.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000285",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      11.800000000000011,
+      -1.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000200",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000342",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000120",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -46.0,
+      -38.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000011",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000153",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -15.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000194",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -160.0,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000214",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      162.0,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000332",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000193",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      50.0,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000092",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      40.0,
+      -19.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000266",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -140.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000146",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      109.0,
+      -39.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000241",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -40.0,
+      -27.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000053",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000015",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000041",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      50.0,
+      -38.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000269",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -148.0,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000088",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000136",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      40.80000000000001,
+      -42.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000065",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000264",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      69.0,
+      -36.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000180",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      80.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000307",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      69.0,
+      -36.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "eagle_test_000045",
+   "type": "EAGLE",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      156.0,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_12-13_Linia_32_2016-06_1465216874_referring_grounding_bfov_E000066",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -134.8,
+      -20.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__211bcfad-ec2c-4e8b-9870-80b1f19c1e56_referring_grounding_bfov_E000020",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -154.0,
+      -24.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__718c8c94-c21d-425c-b288-5e2725db8a40_referring_grounding_bfov_E000028",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -144.0,
+      -19.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__0cd0729b-2f1f-4384-b250-f8e034ca487c_referring_grounding_bfov_E000013",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -146.0,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__eee084ca-3561-47e3-ac86-9f44fffbc35d_referring_grounding_bfov_E000018",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      -36.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__4d0575c8-7cf2-4f01-9213-ac6dd1321c38_referring_grounding_bfov_E000020",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -158.0,
+      28.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__e80e18a8-54a4-4425-87a5-f372b0685f36_referring_grounding_bfov_E000002",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      10.800000000000011,
+      -30.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__2e0407fa-61c7-43bc-98ef-087dccb8876f_referring_grounding_bfov_E000063",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -112.8,
+      -11.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__ef88646b-7be9-4681-b472-b405924d6316_referring_grounding_bfov_E000002",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -10.199999999999989,
+      -36.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Bolshaya_Zelenina_Street_26_2016-07_1469021219_referring_grounding_bfov_E000022",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      60.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__6439fdca-76dc-4b5e-90d4-a064c87fd0ac_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -47.19999999999999,
+      -31.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Verkleinert_Innenansicht_Dorfkirche_Haindorf_referring_grounding_bfov_E000001",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -15.0,
+      40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__0b046ad7-bec7-4ec3-ab56-8a4ff66befca_referring_grounding_bfov_E000001",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.800000000000011,
+      -30.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__d33ce8bf-fc22-4890-afa4-10883614a56e_referring_grounding_bfov_E000019",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.800000000000011,
+      -36.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__6a69fd50-4993-4800-b79e-216635ce95bd_referring_grounding_bfov_E000029",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      139.0,
+      -29.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Apsheronskaya_narrow_gauge_railway_360_25825945354_referring_grounding_bfov_E000026",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -150.0,
+      -32.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_360_panoramas_Estonian_University_of_Life_Sciences_Student_Union_referring_grounding_bfov_E000041",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      -39.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__4129a586-33df-48c9-b96b-d64279210723_referring_grounding_bfov_E000002",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.199999999999989,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__76cd9def-190e-4c72-a469-febee5d3af19_referring_grounding_bfov_E000031",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -129.1,
+      -30.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__fda879dd-c30c-44cb-b797-646a48e92b2a_referring_grounding_bfov_E000008",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__1a824e8e-6624-4e93-b6eb-2ea8fa51c8b3_referring_grounding_bfov_E000015",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      60.0,
+      25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__9e46d19e-1841-4a64-9232-e55b35fb6df1_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.199999999999989,
+      -34.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_2022-01-10_360_Grad_K_ln_K_rnerstra_e_1_referring_grounding_bfov_E000029",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Kokerei_Kaiserstuhl_Panorama_18_referring_grounding_bfov_E000008",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      80.0,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__ed68b0c8-b23d-4b03-9caf-cf22839315fb_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.800000000000011,
+      -36.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_2020-04-11_144546_Hanover_Military_Cemetery_CWGC_referring_grounding_bfov_E000001",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      30.0,
+      -1.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__3aac5e76-50fb-45ec-99e3-b32e5e4dd332_referring_grounding_bfov_E000042",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      -32.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Beskudnikovsky_District_Moscow_Russia_-_panoramio_16_referring_grounding_bfov_E000005",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      62.0,
+      -40.5,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_360_panorama_-_Room_in_Hovhannes_Tumanyan_house_museum_in_Dsegh_referring_grounding_bfov_E000001",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      -39.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Apsheronskaya_narrow_gauge_railway_360_25825945354_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      32.80000000000001,
+      -33.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__af929828-42d1-4a7e-82cc-685f1e760233_referring_grounding_bfov_E000017",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -114.0,
+      -12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__29528e05-c243-42bb-a665-1b72b1a7063f_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -107.0,
+      -20.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_San_Diego_Panorama_DSC_2322-DSC_2333_referring_grounding_bfov_E000001",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      50.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__55badf5f-5f79-45e2-99a4-8e34e3f5e29f_referring_grounding_bfov_E000045",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -149.0,
+      -20.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Biblioteca_P_blica_de_vora_-_Hall_de_entrada_360_panorama_referring_grounding_bfov_E000028",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -149.0,
+      -36.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__6ebfe6e3-a540-4c21-9098-ca3cd1fd6c14_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -15.800000000000011,
+      -27.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__f15cbf7d-7d30-465a-acf1-fb26ed837895_referring_grounding_bfov_E000010",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      40.80000000000001,
+      -31.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__532e9709-1100-4cdf-aa3a-fe4613a65f3b_referring_grounding_bfov_E000044",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -136.0,
+      -17.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__5ca7ccfe-7bf5-43c0-b2a1-55b405221686_referring_grounding_bfov_E000045",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -159.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__597ec58b-46e8-4a5e-b965-f6bc5611b76f_referring_grounding_bfov_E000026",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_360_Panorama_Steinstra_e_G_rlitz_referring_grounding_bfov_E000043",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -160.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__836bb2d1-72a6-4977-bb84-b1680415c9c3_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      60.0,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__f256905c-5a91-4552-ae34-3c5c5e840884_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -10.199999999999989,
+      -30.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__f08254d4-03fb-4ecb-ae96-ae2720cff1e3_referring_grounding_bfov_E000025",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -138.8,
+      -25.5,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__9e75e894-3d55-4c4b-a154-4d15aba4c471_referring_grounding_bfov_E000029",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -136.7,
+      -34.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__0d45cefa-b006-46b2-a6d9-280aec2f5edf_referring_grounding_bfov_E000001",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.199999999999989,
+      -30.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__f19fa6d4-e9c9-4048-958d-014e40fc88f0_referring_grounding_bfov_E000022",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      60.0,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__ec9025b9-f26e-4844-ae9b-efc73c10814f_referring_grounding_bfov_E000019",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      80.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_10-11_Linia_15B_2016-06_1465214257_referring_grounding_bfov_E000103",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      17.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__536af263-6804-4597-ae15-d5fc6d5d826f_referring_grounding_bfov_E000016",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -128.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_360_panoramas_Estonian_University_of_Life_Sciences_workroom_referring_grounding_bfov_E000063",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -50.0,
+      -16.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__78e499f8-5bec-4f50-8e75-b2c7dde671c4_referring_grounding_bfov_E000016",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__eaf3637b-f99d-4647-8c79-8825770400bc_referring_grounding_bfov_E000017",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -128.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_360_panoramas_Estonian_University_of_Life_Sciences_Student_Union_referring_grounding_bfov_E000081",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__e0d32962-a92f-44a6-8a70-35efec165844_referring_grounding_bfov_E000035",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -144.0,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Academic_District_Moscow_Russia_-_panoramio_142_referring_grounding_bfov_E000024",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -120.0,
+      -12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__5d5563b8-17dd-404c-819a-0db60470190d_referring_grounding_bfov_E000059",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -114.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__129f6042-189b-4500-a872-e5b049605cd0_referring_grounding_bfov_E000002",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      30.0,
+      20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__0387be26-d423-46d7-8b07-a7a2fe6edc76_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      30.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__7d0de7d7-e91b-44d9-b2a5-288a6560fd86_referring_grounding_bfov_E000020",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -118.0,
+      -17.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__ef88646b-7be9-4681-b472-b405924d6316_referring_grounding_bfov_E000056",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -129.0,
+      -17.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__f93ffd7a-06d7-4e14-a1eb-2841866808d7_referring_grounding_bfov_E000056",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -125.0,
+      -28.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__c18a9f14-4b9e-42c4-85d1-0b1ba0f370b7_referring_grounding_bfov_E000053",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -112.8,
+      -27.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_2018wikimania-group-photo-3_referring_grounding_bfov_E000003",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      10.800000000000011,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__0c809d1e-0f9a-4ee1-8bf1-09d3f4e4004a_referring_grounding_bfov_E000042",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -165.0,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__7ac724dd-a7bb-4996-810f-5dff99373bc1_referring_grounding_bfov_E000001",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -34.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__9d8c23ac-329b-4368-89cb-bc69803a7d4d_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.800000000000011,
+      -30.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__0d45cefa-b006-46b2-a6d9-280aec2f5edf_referring_grounding_bfov_E000015",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      40.0,
+      -28.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__6ae662f9-6f43-487c-af42-7b56b441d53a_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -40.80000000000001,
+      -36.6,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__e80e18a8-54a4-4425-87a5-f372b0685f36_referring_grounding_bfov_E000050",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -130.0,
+      -17.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_360_panoramas_Estonian_University_of_Life_Sciences_class_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -16.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__9f290afb-9856-48b3-970c-5ac7394fc291_referring_grounding_bfov_E000022",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -128.0,
+      -16.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_2021-08-15_124141_Langelsheim_Wolfshagen_im_Harz_St._Thomas_referring_grounding_bfov_E000018",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      13.800000000000011,
+      -39.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Ayinger_Privatbrauerei_-_Panorama_3_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      17.0,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__afe13332-d993-4cf3-b385-03021e266ed4_referring_grounding_bfov_E000012",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.800000000000011,
+      -29.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__b0a467d3-b355-4a32-b6d6-9d0e6e3d914a_referring_grounding_bfov_E000014",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -129.0,
+      -17.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__3012cc98-abd8-41ad-9eb4-ae7919c24591_referring_grounding_bfov_E000021",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -132.9,
+      -16.1,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__2aeeb361-d697-444a-bdf4-fd3f4fb5ce9d_referring_grounding_bfov_E000033",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__ef88646b-7be9-4681-b472-b405924d6316_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -130.8,
+      -17.1,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__538d1d60-9e16-418a-b0ad-39ff3e773b77_referring_grounding_bfov_E000009",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      80.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__b1abcba2-eda7-40ea-bf17-664933341e4a_referring_grounding_bfov_E000035",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_2019-06-22_Parkanlage_Sanssouci_Wikipedianische_KulTour_by_DCB_015_referring_grounding_bfov_E000048",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      160.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__2cc1e6c2-3a21-417b-b5a6-2980124fc4e2_referring_grounding_bfov_E000022",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.800000000000011,
+      -32.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_K_hlschrank_Panorama_referring_grounding_bfov_E000002",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -12.199999999999989,
+      -42.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__cbd0f307-f6d3-4023-9782-7ece7689afc1_referring_grounding_bfov_E000025",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -144.0,
+      -20.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__1b6c182a-9702-4ea8-aa5c-cbcb7fd625ab_referring_grounding_bfov_E000048",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -120.0,
+      -20.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_2020-04-28_121804_Clausthal-Zellerfeld_Friedhof_referring_grounding_bfov_E000003",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      129.0,
+      17.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__98a458bb-cfd1-49ae-9ad3-15465d9f8573_referring_grounding_bfov_E000003",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      -28.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_360_panoramas_Estonian_University_of_Life_Sciences_workroom_referring_grounding_bfov_E000049",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -159.0,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__3cd20d02-03f8-43aa-94b3-9e962269b122_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_2023-06-05._Orkhevi_Central_Park_Orkhevi_Tbilisi_referring_grounding_bfov_E000051",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -130.0,
+      14.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__d03d10a9-1763-445e-9d5a-c52c8746433d_referring_grounding_bfov_E000020",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      60.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__fa9e4f83-9292-46ad-97d1-ce56d8a76366_referring_grounding_bfov_E000011",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      11.800000000000011,
+      -32.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__9636eca6-a3f0-40c4-9666-563d5a4d4fa2_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      30.0,
+      -36.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__d07d86a6-b373-4294-82f6-4e4ae461da06_referring_grounding_bfov_E000012",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -139.0,
+      12.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Gustav_Landauer_Bibliothek_Witten_Panorama_referring_grounding_bfov_E000047",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.800000000000011,
+      36.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__9e46d19e-1841-4a64-9232-e55b35fb6df1_referring_grounding_bfov_E000046",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      109.0,
+      -22.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_360_view_of_Mrs._Sandburg_s_Bedroom_2a47eada-2d4c-4c54-8bce-8fe81c56e617_referring_grounding_bfov_E000037",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -130.8,
+      -26.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__597ec58b-46e8-4a5e-b965-f6bc5611b76f_referring_grounding_bfov_E000016",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      16.0,
+      1.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__537a5ae8-375f-48bb-b507-372a189d70bd_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -60.0,
+      -27.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__6ebfe6e3-a540-4c21-9098-ca3cd1fd6c14_referring_grounding_bfov_E000022",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -138.0,
+      -20.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_2024-02-08_111411_K_nigslutter_Kaiserdom_referring_grounding_bfov_E000014",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      112.0,
+      -24.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__5ab92218-1805-437e-9072-af753518404d_referring_grounding_bfov_E000007",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      60.0,
+      -31.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_360_30_referring_grounding_bfov_E000026",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -120.0,
+      -19.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_360_panoramas_Estonian_University_of_Life_Sciences_workroom_referring_grounding_bfov_E000064",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -120.8,
+      -29.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Bolshaya_Monetnaya_Street_23_2016-07_1468957732_referring_grounding_bfov_E000006",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__e605849e-b135-4042-a67a-afe183ebb980_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -62.0,
+      -28.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_360_panoramas_Estonian_University_of_Life_Sciences_library_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      50.0,
+      -22.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__4dc7eb9a-e707-4b50-bf7f-f81fbffd62df_referring_grounding_bfov_E000027",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      13.800000000000011,
+      -1.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__23ef6d4f-75ba-48c7-8d9a-5ab18b9c83db_referring_grounding_bfov_E000007",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.800000000000011,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__0c809d1e-0f9a-4ee1-8bf1-09d3f4e4004a_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.800000000000011,
+      -38.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__b9f6501b-8022-44be-82cd-0c7d22cd40a5_referring_grounding_bfov_E000035",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -119.1,
+      -26.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_2017.03.17_Capital_TransPride_Planning_Washington_DC_USA_3869_33361284461_referring_grounding_bfov_E000041",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      130.0,
+      -11.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Bennewitz-Leulitz-Laurentiuskirche-vOrgel-IMG_1349-8x5B-360x180G-PanoS-11-10-2024_referring_grounding_bfov_E000009",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      80.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__13164f89-3b53-49f0-9315-39917fec6539_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -49.0,
+      -26.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_360_30_referring_grounding_bfov_E000003",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Au_March_de_la_Butte_Paris_April_2007_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      12.800000000000011,
+      1.4,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__e237dd2b-c853-46d9-80b7-80032b8a2b3a_referring_grounding_bfov_E000009",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      69.0,
+      -33.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_San_Diego_Panorama_DSC_1921-DSC_1926_referring_grounding_bfov_E000002",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      60.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__300dacb6-e916-4187-a05d-cd8fd9ed2475_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -60.0,
+      -31.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__ef88646b-7be9-4681-b472-b405924d6316_referring_grounding_bfov_E000001",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -27.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__6e075003-ee9e-4792-95d8-5b5563bc0e25_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      15.0,
+      -34.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_2016_Moscow_metro_exhibition_26928472450_referring_grounding_bfov_E000008",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      60.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__3462c3bd-8537-4052-bef5-706988581e4a_referring_grounding_bfov_E000040",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__6a69fd50-4993-4800-b79e-216635ce95bd_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -34.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_2025-03_-_Puits_Arthur-de-Buyer_photosph_re_360_-_048_referring_grounding_bfov_E000008",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -128.0,
+      -32.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Potsdamer_Platz_Berlin_360x180_160403_ako_referring_grounding_bfov_E000002",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      30.0,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__d03d10a9-1763-445e-9d5a-c52c8746433d_referring_grounding_bfov_E000042",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -140.8,
+      -12.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__2d5b1b75-fb61-428f-b32b-d070da103015_referring_grounding_bfov_E000041",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -130.0,
+      -20.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__71e4c1fb-c14e-467f-bf22-ada89a0b3bff_referring_grounding_bfov_E000056",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -17.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__3ef53eb1-236f-47e9-9c21-2d65135eded9_referring_grounding_bfov_E000025",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      144.0,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Biblioteca_P_blica_de_vora_-_Hall_de_entrada_360_panorama_referring_grounding_bfov_E000006",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -60.0,
+      -39.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__19040a77-7c32-459f-8d60-9d620800a086_referring_grounding_bfov_E000001",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.800000000000011,
+      -41.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__0f491bae-3eb7-4e7c-ad09-d2382d6d7fdc_referring_grounding_bfov_E000026",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__2b2cdc68-b56b-4a62-89fa-07935ba374cc_referring_grounding_bfov_E000027",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -150.0,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__edf6d580-f80c-4b10-af34-a41b51ce6f47_referring_grounding_bfov_E000005",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.800000000000011,
+      -29.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_kemlakagede_cirebon-pano_360_masjid_dalam-2019_06_referring_grounding_bfov_E000002",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      117.0,
+      -24.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_San_Diego_Panorama_DSC_2305-DSC_2318_referring_grounding_bfov_E000006",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -139.1,
+      -36.6,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__45d63688-db00-42aa-a9b0-6d4d65950c5d_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__bcf3c801-5d04-4ac8-9305-ddb13c875bc8_referring_grounding_bfov_E000013",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      130.0,
+      -24.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Apsheronskaya_narrow_gauge_railway_360_25825945354_referring_grounding_bfov_E000025",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -105.0,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__d33ce8bf-fc22-4890-afa4-10883614a56e_referring_grounding_bfov_E000009",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.199999999999989,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_K_hlschrank_Panorama_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.800000000000011,
+      -36.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Academic_District_Moscow_Russia_-_panoramio_148_referring_grounding_bfov_E000041",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      139.0,
+      -36.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Isabella_Plantation_3_360x180_London_UK_-_Diliff_referring_grounding_bfov_E000007",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -148.0,
+      -26.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Academic_District_Moscow_Russia_-_panoramio_127_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.800000000000011,
+      -29.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_360_panoramas_Estonian_University_of_Life_Sciences_workroom_referring_grounding_bfov_E000027",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      136.0,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Beata_Vergine_Annunziata_Linzanico_Abbadia_Lariana_photosphere_on_back_side_referring_grounding_bfov_E000012",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      46.80000000000001,
+      -19.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_2023-Mai-20_15h52min_Wien_Stephansplatz_Ecke_Schulerstra_e_Rotenturmgasse_Fiaker_Polizeiauto_Schild_Don_t_look_up_am_Steffl_referring_grounding_bfov_E000032",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      -38.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__e9081d86-b7dd-4629-8e29-e8e70c2081eb_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      30.0,
+      -36.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__4dc7eb9a-e707-4b50-bf7f-f81fbffd62df_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      50.0,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Bochum_1_referring_grounding_bfov_E000025",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      80.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_360_panoramas_Estonian_University_of_Life_Sciences_International_Office_referring_grounding_bfov_E000005",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -28.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_10-11_Linia_25_2016-06_1465213136_referring_grounding_bfov_E000067",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -142.8,
+      -20.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_2021-08-15_124141_Langelsheim_Wolfshagen_im_Harz_St._Thomas_referring_grounding_bfov_E000028",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -130.0,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_2022-01-10-Marktkapelle_St._Mari_Himmelfahrt-3_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__2fbacd9e-2ba3-4d66-ae16-b61b826ee7e0_referring_grounding_bfov_E000042",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -162.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__8747d46a-96aa-4b26-9d1c-15898657c863_referring_grounding_bfov_E000035",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_360_panoramas_Estonian_University_of_Life_Sciences_class_referring_grounding_bfov_E000002",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      10.800000000000011,
+      -34.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__0c809d1e-0f9a-4ee1-8bf1-09d3f4e4004a_referring_grounding_bfov_E000043",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      112.0,
+      -34.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__7b01f796-f7d2-4e41-9f0c-fa5ae40123e1_referring_grounding_bfov_E000008",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      162.0,
+      -34.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__fd0e06c0-fd95-4f2b-885d-ff520251b562_referring_grounding_bfov_E000013",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      60.0,
+      -34.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__5fac7cc3-32e5-47d4-9dae-451b7ab0b533_referring_grounding_bfov_E000002",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -120.0,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__2d5b1b75-fb61-428f-b32b-d070da103015_referring_grounding_bfov_E000027",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      119.0,
+      -30.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__508f6031-03f9-4116-a05b-70b80176d327_referring_grounding_bfov_E000014",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      130.0,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Wikimedia_Sverige_Kontor_2_referring_grounding_bfov_E000030",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__375ac705-faca-4af1-a1cf-f3362787bff4_referring_grounding_bfov_E000026",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -130.6,
+      -17.1,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Wikimedia_Sverige_Kontor_3_referring_grounding_bfov_E000021",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      50.0,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Blokhina_Street_6_2016-07_1468758251_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.199999999999989,
+      -27.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__0387be26-d423-46d7-8b07-a7a2fe6edc76_referring_grounding_bfov_E000027",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      80.80000000000001,
+      -32.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__5f21051d-6ed9-40ef-b756-d52700adf58f_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.199999999999989,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__d00a0d52-5df6-42e7-9046-8ea0e1d95ab4_referring_grounding_bfov_E000046",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -121.0,
+      -25.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__33309c50-20d5-49af-b911-c62d2e1e56f5_referring_grounding_bfov_E000017",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      80.80000000000001,
+      -26.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__78e499f8-5bec-4f50-8e75-b2c7dde671c4_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -47.0,
+      -32.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__6b0557df-81cb-4bb6-8fc1-9db10eb09353_referring_grounding_bfov_E000009",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      60.0,
+      -32.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_2020-06-15_170032_Hannover_Am_Klagesmarkt_referring_grounding_bfov_E000031",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -150.0,
+      19.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__df56db77-fc6f-4923-927e-02588bbb07e3_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      50.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__4d84bd27-7e23-4c54-bc04-9e83e3fce77b_referring_grounding_bfov_E000048",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -119.0,
+      -13.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_2017.03.17_Capital_TransPride_Planning_Washington_DC_USA_3869_33361284461_referring_grounding_bfov_E000054",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -129.0,
+      1.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__2e0407fa-61c7-43bc-98ef-087dccb8876f_referring_grounding_bfov_E000002",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      50.0,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__f868b9f7-b714-48d6-bb1a-c4ebadf065fb_referring_grounding_bfov_E000041",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -126.0,
+      -28.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__eee084ca-3561-47e3-ac86-9f44fffbc35d_referring_grounding_bfov_E000034",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -157.0,
+      -22.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__ef88646b-7be9-4681-b472-b405924d6316_referring_grounding_bfov_E000005",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      30.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_360_panoramas_Estonian_University_of_Life_Sciences_Student_Union_referring_grounding_bfov_E000003",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -27.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_360_panoramas_Estonian_University_of_Life_Sciences_workroom_referring_grounding_bfov_E000065",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -130.0,
+      -12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_Verlassener_Gutshof_01_referring_grounding_bfov_E000006",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      130.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__d708029a-5163-45e7-81c7-abad2fa0d2cd_referring_grounding_bfov_E000040",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -134.0,
+      -26.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__0b93170a-b28a-4dbc-ac79-709cb55abee9_referring_grounding_bfov_E000001",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -60.0,
+      -32.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__59d2b3ef-5cb4-48b0-8933-f3f8b6e3a62c_referring_grounding_bfov_E000001",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__d708029a-5163-45e7-81c7-abad2fa0d2cd_referring_grounding_bfov_E000001",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -17.19999999999999,
+      -37.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_360_panorama_Lake_Tahoe_Blvd_and_Park_Ave_CA_2025-08-06_17-13-39_referring_grounding_bfov_E000047",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -150.0,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__5426ca0c-b1a7-4306-bd2f-8c7cb7200816_referring_grounding_bfov_E000026",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -149.0,
+      -14.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__1ab4e0f1-5f7d-47ea-bb38-dcfb9f8b6a1a_referring_grounding_bfov_E000001",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__a7858c5a-d7ad-476c-80fc-bcbf4b94d284_referring_grounding_bfov_E000026",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -159.0,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__59af2629-1bc8-4311-b62a-5bf55208858e_referring_grounding_bfov_E000000",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.0,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_360_view_of_Mrs._Sandburg_s_Bedroom_2a47eada-2d4c-4c54-8bce-8fe81c56e617_referring_grounding_bfov_E000004",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -60.0,
+      -26.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__2ff43722-6d11-4378-9b65-5b012935dadb_referring_grounding_bfov_E000025",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -170.0,
+      -6.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__b1abcba2-eda7-40ea-bf17-664933341e4a_referring_grounding_bfov_E000021",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -149.0,
+      -14.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_panoramax__fadd09c2-883d-45e9-9602-fb8fc5c7d77c_referring_grounding_bfov_E000041",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -140.0,
+      -33.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "ps_commons__File_2018.04.14_Science_March_Washington_DC_USA_545418317_41452646482_referring_grounding_bfov_E000106",
+   "type": "PS_REF",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -146.0,
+      -34.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1307",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -59.84,
+      -28.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_692",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -40.19999999999999,
+      -28.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1667",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      64.41999999999996,
+      -27.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1333",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      173.74,
+      -17.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1219",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -64.75999999999999,
+      -30.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_288",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      76.91000000000003,
+      -32.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1000",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      116.82,
+      40.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1060",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -14.120000000000005,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1720",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      39.84,
+      1.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1647",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      36.370000000000005,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2180",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      50.74000000000001,
+      -36.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_761",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -26.579999999999984,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2266",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -125.49000000000001,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_781",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      25.079999999999984,
+      -16.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1549",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      30.189999999999998,
+      -32.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1451",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -13.490000000000009,
+      -20.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1130",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      11.580000000000013,
+      -16.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1827",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -50.19,
+      -21.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2479",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      143.57999999999998,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1570",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -98.19999999999999,
+      -34.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_593",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.900000000000006,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_454",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -137.92000000000002,
+      46.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1831",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -4.639999999999986,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_581",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -93.5,
+      36.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_837",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      13.490000000000009,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1742",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      23.47999999999999,
+      -16.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_874",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      21.189999999999998,
+      -38.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_429",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -4.019999999999982,
+      -10.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1147",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -69.64999999999999,
+      30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_60",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      126.94999999999999,
+      -16.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_665",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -51.120000000000005,
+      -17.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1162",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      17.579999999999984,
+      50.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1434",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      22.680000000000007,
+      -40.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1371",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -54.5,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_981",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      150.49,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1253",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -122.15,
+      -45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2275",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      130.44,
+      1.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1323",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -54.85000000000001,
+      -38.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1799",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -3.3799999999999955,
+      17.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1483",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      100.82,
+      -38.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1688",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      32.879999999999995,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1633",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      169.61,
+      15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_870",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -28.139999999999986,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1213",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      15.449999999999989,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_579",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -43.889999999999986,
+      37.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1118",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -10.419999999999987,
+      -38.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_873",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -11.180000000000007,
+      32.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_940",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -85.50999999999999,
+      -39.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1484",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -1.8199999999999932,
+      -3.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1786",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      71.63,
+      16.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2504",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -49.94999999999999,
+      -32.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1227",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      108.14999999999998,
+      12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_826",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      105.89999999999998,
+      32.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1099",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      78.31,
+      -27.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_691",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      149.74,
+      -20.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_442",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      130.07999999999998,
+      -48.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1853",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      131.34000000000003,
+      20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1978",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -51.25999999999999,
+      -32.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1907",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -131.05,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1670",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      16.24000000000001,
+      -48.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_174",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -163.38,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2209",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      34.829999999999984,
+      -38.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1383",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      22.599999999999994,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1259",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -15.879999999999995,
+      -3.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1746",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      36.19999999999999,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1630",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      179.38,
+      -27.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_848",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -59.55000000000001,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_698",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -77.12,
+      -32.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2540",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      138.53999999999996,
+      -26.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1169",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -154.57999999999998,
+      -25.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_932",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -52.02999999999997,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_856",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -131.04000000000002,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1573",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      19.939999999999998,
+      -42.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_304",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      95.12,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1813",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      3.9499999999999886,
+      -32.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_869",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -19.389999999999986,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1546",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -85.56,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_743",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -69.24999999999999,
+      -37.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_675",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -123.69999999999999,
+      -17.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2480",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -147.0,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1270",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      114.20999999999998,
+      -39.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1136",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      5.509999999999991,
+      -39.1,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1104",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -16.039999999999992,
+      -34.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1418",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -20.319999999999993,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1862",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -5.009999999999991,
+      -44.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_751",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      44.44999999999999,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2281",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -53.14,
+      -1.4,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1504",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      50.21000000000001,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1321",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -108.80000000000001,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_746",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      116.82,
+      -28.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1450",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -90.60999999999999,
+      -26.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1183",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -69.81,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1569",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -140.14,
+      -17.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1634",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -43.389999999999986,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2421",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      67.88,
+      -14.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2078",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -152.48,
+      -39.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1375",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      40.06,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1331",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -51.08000000000001,
+      -24.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2433",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -172.53,
+      -36.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2155",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.199999999999989,
+      -27.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1036",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -131.14,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1875",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -177.45,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1335",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -99.44999999999999,
+      -36.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2198",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.93,
+      54.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1565",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      85.82,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1619",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      82.81,
+      45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2069",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      23.639999999999986,
+      -38.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2310",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -72.15,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1411",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -86.89,
+      -1.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1523",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -41.860000000000014,
+      -1.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_872",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -169.60000000000002,
+      -42.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_72",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      36.589999999999975,
+      -24.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1068",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -75.88,
+      -34.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1676",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -165.57,
+      -1.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1738",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -90.01,
+      50.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1028",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      31.879999999999995,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1847",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      97.5,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1034",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -92.63999999999999,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_278",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -173.6,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1382",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      32.81999999999999,
+      -26.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2238",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      16.319999999999993,
+      -17.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2182",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      125.17000000000002,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_933",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -0.46999999999999886,
+      -36.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1515",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -1.9699999999999989,
+      26.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1794",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      5.6299999999999955,
+      20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2518",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      63.75999999999999,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1891",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -30.189999999999998,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1138",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -21.72,
+      -32.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1481",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -104.94,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_989",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      50.72999999999999,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1694",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      53.920000000000016,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1678",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      20.689999999999998,
+      -20.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1829",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -51.599999999999994,
+      15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1291",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      81.30000000000001,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2487",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      132.42000000000002,
+      -12.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1818",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      20.560000000000002,
+      -27.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2484",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -82.45999999999998,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1368",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      163.24,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_292",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -159.74,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2017",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -0.5199999999999818,
+      -1.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_878",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      32.03999999999999,
+      20.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_716",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -32.55000000000001,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_294",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      149.81,
+      -12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_997",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      121.50999999999999,
+      -12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_120",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -56.599999999999994,
+      50.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1756",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -12.629999999999995,
+      -22.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1894",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      171.94,
+      -36.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2460",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      10.259999999999991,
+      -36.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1052",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      149.99,
+      50.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_769",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      126.23000000000002,
+      -38.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2015",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -78.87,
+      -40.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_747",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -94.47999999999999,
+      -27.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1597",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -76.38999999999999,
+      -27.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1273",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      74.01999999999998,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1123",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -160.06,
+      50.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1347",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      7.8799999999999955,
+      -7.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1143",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      32.99000000000001,
+      -19.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1389",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -172.29999999999995,
+      -42.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1341",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -11.810000000000002,
+      -22.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_258",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      92.19,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1466",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      6.689999999999998,
+      45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_627",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -62.49000000000001,
+      -22.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1631",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -142.57,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1806",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -45.370000000000005,
+      -12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1826",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -54.370000000000005,
+      -22.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1370",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -0.009999999999990905,
+      -27.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1755",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -36.44999999999999,
+      -17.1,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1509",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -121.19999999999999,
+      -39.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_523",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -20.579999999999984,
+      -12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2151",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      4.5,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2537",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -18.439999999999998,
+      -12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1750",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -35.44,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_854",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -26.310000000000002,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2461",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      176.0,
+      45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1399",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      128.32999999999998,
+      -16.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1506",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      140.53999999999996,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1203",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -23.310000000000002,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1861",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      104.75999999999999,
+      -38.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1311",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      93.24000000000001,
+      -12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1803",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      103.04000000000002,
+      -29.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1151",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      147.38,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1520",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -72.42000000000002,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1486",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -120.35000000000001,
+      30.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_894",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -111.82,
+      56.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1815",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      13.860000000000014,
+      -17.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_136",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -113.66,
+      -27.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1598",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      58.72999999999999,
+      -12.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_10",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      127.58000000000004,
+      15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1727",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -147.55,
+      -44.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_809",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -5.009999999999991,
+      -38.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2534",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -30.47,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1351",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -109.25999999999999,
+      20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1460",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      3.8100000000000023,
+      -42.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_928",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -105.26999999999998,
+      55.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1055",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -110.68,
+      -32.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1970",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      112.69,
+      -28.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1329",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      103.02999999999997,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_942",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      67.12,
+      40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1001",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      4.810000000000002,
+      -12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1779",
+   "type": "UNIQ",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      55.17999999999998,
+      56.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  }
+ ],
+ "sec_total": 0.0021333694458007812
+}

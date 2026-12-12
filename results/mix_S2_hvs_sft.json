@@ -1,0 +1,10796 @@
+{
+ "rows": [
+  {
+   "id": "aprs_test_1166",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -66.32,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1105",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -144.99,
+      -28.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2271",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      142.42000000000002,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1103",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      101.67000000000002,
+      -32.4,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_186",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      111.38,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_462",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -87.10000000000002,
+      -40.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1850",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      144.37,
+      -50.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2454",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -81.44999999999999,
+      -22.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_361",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -52.94999999999999,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_703",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      150.48000000000002,
+      -16.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_824",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -103.36000000000001,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2113",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      14.210000000000008,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2303",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      58.339999999999975,
+      -44.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_963",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -35.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_162",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      13.419999999999987,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2467",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      119.43,
+      -38.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_100",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      78.94,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1364",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      50.44,
+      -14.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1191",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      3.3700000000000045,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_409",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -124.24,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1394",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -81.80000000000001,
+      -16.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2391",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -20.560000000000002,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2354",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -28.30000000000001,
+      -38.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1731",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      61.58000000000004,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2084",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      8.939999999999998,
+      -28.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_230",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      85.32,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1943",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      70.0,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2013",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      141.47000000000003,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_432",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -52.960000000000036,
+      -24.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2556",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -65.74000000000001,
+      -42.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1018",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -101.64999999999998,
+      -10.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1174",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      17.04000000000002,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2533",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -28.779999999999973,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1761",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      47.56,
+      -14.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1324",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      59.879999999999995,
+      -22.4,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1109",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -147.5,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1304",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      123.94,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_132",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.120000000000005,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_274",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -30.45999999999998,
+      -23.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1344",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -0.8100000000000023,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2221",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      23.53,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2516",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -36.99000000000001,
+      -33.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_62",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      114.68,
+      -45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_93",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -1.5800000000000125,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1717",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      128.0,
+      -30.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1775",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -177.36,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_379",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -66.06,
+      -38.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1822",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -55.94999999999999,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_929",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -68.88,
+      -34.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_302",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -110.87,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2019",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      75.37,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1560",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -140.63,
+      -16.5,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1870",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -40.44,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1002",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      39.74000000000001,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_569",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -24.620000000000005,
+      -13.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2555",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -140.37,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2230",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -23.069999999999936,
+      -24.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2220",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      39.30000000000001,
+      30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2499",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      145.23000000000002,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1393",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -94.38,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_322",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      58.19999999999999,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2378",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -78.69,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_182",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      147.99,
+      24.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1751",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -105.50999999999999,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2023",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      116.63,
+      -16.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1334",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -80.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1769",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -16.69999999999999,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1828",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -90.33999999999997,
+      -14.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_971",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -144.03,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1876",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      39.31,
+      -38.4,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_357",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      55.91999999999999,
+      28.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1966",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -69.75999999999999,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2067",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      99.88,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1789",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -81.12,
+      -22.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_844",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -23.779999999999973,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2237",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -175.3,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2337",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -124.72,
+      50.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2546",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      94.55000000000001,
+      -14.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2423",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      98.68,
+      -35.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1111",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      82.69999999999999,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2256",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -42.44,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_839",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -110.19999999999999,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2430",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -37.78999999999999,
+      -14.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2161",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      87.73000000000002,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2367",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.74000000000001,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1964",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      162.32,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2514",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      109.81,
+      -38.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_347",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      18.75999999999999,
+      -24.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1471",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      16.05000000000001,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2350",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      58.77000000000001,
+      25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2232",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -178.95,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_549",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      93.86000000000001,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_106",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      123.94,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2227",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      39.579999999999984,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1121",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -16.310000000000002,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1272",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      118.06,
+      -40.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1071",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -21.810000000000002,
+      -14.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2179",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      116.82,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_555",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      116.63999999999999,
+      -14.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1298",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      106.63,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1029",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -72.02000000000001,
+      -26.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2239",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2448",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      44.56999999999999,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_218",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      4.740000000000009,
+      -28.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_123",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -92.86,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_108",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -0.6299999999999955,
+      -23.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1378",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -153.07,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_749",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -117.05000000000001,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_78",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      16.680000000000007,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1473",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -72.76,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1922",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -57.36,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1624",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -88.82,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1636",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      48.44,
+      53.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2370",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -29.0,
+      14.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_637",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -97.69,
+      -1.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_679",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -135.07999999999998,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_260",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      137.63,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2216",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      80.76999999999998,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2290",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -156.14,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1814",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      60.889999999999986,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2225",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -24.139999999999986,
+      -18.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1426",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      89.56,
+      -18.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2517",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      115.80000000000001,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1487",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      92.88,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1196",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      21.22999999999999,
+      -42.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1439",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -91.99,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_879",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      148.24,
+      20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_328",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      149.8,
+      -42.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_418",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      58.31999999999999,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1214",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      106.88,
+      -14.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1618",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      90.56,
+      24.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1204",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -49.24000000000001,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_236",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -48.75999999999999,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2482",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      160.45,
+      -22.4,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1186",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -84.21000000000004,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_188",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.639999999999986,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_272",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      7.110000000000014,
+      -32.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2357",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      37.170000000000016,
+      38.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2214",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -74.08000000000004,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_443",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -150.79,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2123",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      23.47999999999999,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_90",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      52.98000000000002,
+      -19.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2246",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -7.970000000000027,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1278",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -2.6399999999999864,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1228",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      34.06999999999999,
+      -40.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1980",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      5.449999999999989,
+      15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2530",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      102.13999999999999,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_86",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -89.66,
+      -4.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1412",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -101.22999999999999,
+      30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_931",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      99.51999999999998,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2098",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -87.82999999999998,
+      10.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_742",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -133.37,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_225",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -108.24,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1016",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      130.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_206",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      143.99,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2435",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      96.31,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1035",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      39.610000000000014,
+      -16.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1992",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -2.8799999999999955,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2341",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      51.379999999999995,
+      -18.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_998",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -11.240000000000009,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1004",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -41.379999999999995,
+      -12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_525",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -56.64,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_38",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      121.91999999999996,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2307",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      147.76,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_681",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      43.80000000000001,
+      -38.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2284",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      119.80000000000001,
+      -30.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1051",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      105.36000000000001,
+      -14.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2334",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      54.639999999999986,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1713",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      42.829999999999984,
+      -32.5,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_413",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -51.129999999999995,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_613",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -14.560000000000002,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_16",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      9.639999999999986,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_603",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      97.86000000000001,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1896",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      76.81,
+      -14.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2519",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -33.56999999999999,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2119",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -142.24,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_355",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -81.32,
+      1.5,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2164",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.829999999999984,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_28",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      7.490000000000009,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2431",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      28.560000000000002,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1059",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      33.00999999999999,
+      25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1988",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      131.77999999999997,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_74",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -68.13999999999999,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1737",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      38.18000000000001,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_687",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      151.74,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_410",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.3100000000000023,
+      50.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_545",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      58.860000000000014,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1294",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -30.30000000000001,
+      20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_326",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -168.77999999999997,
+      -18.4,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1356",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -88.81,
+      -16.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_995",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -5.319999999999993,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2053",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      60.79000000000002,
+      -38.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_756",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -106.07999999999998,
+      -30.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_371",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -141.63,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_82",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      132.88,
+      -43.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_615",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      139.20999999999998,
+      50.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1041",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      103.05000000000001,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_965",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      15.180000000000007,
+      44.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1349",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      20.0,
+      -32.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_838",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -20.120000000000005,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2440",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -9.5,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1576",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.18000000000000682,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1840",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -94.88,
+      -23.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_936",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      88.04000000000002,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_537",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      45.05000000000001,
+      -24.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1701",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -96.50999999999999,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_228",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -118.96000000000001,
+      45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_286",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      31.97,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1514",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      42.379999999999995,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1660",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      25.99000000000001,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_887",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      76.83000000000004,
+      15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_446",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -97.63999999999999,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1080",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      178.35000000000002,
+      -39.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_419",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      108.36000000000001,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_359",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -8.680000000000007,
+      -33.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_659",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      30.129999999999995,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_903",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -17.25999999999999,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1441",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      114.81,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_715",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -117.38,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_697",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      112.72000000000003,
+      20.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2175",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -149.26,
+      35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2254",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -74.55000000000001,
+      -1.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_836",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      125.30000000000001,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1073",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -55.25999999999999,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1194",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -53.25999999999999,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1912",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -16.75999999999999,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_126",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -26.810000000000002,
+      -22.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2488",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      161.44,
+      -38.5,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1729",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      32.49000000000001,
+      -18.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_64",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -51.31999999999999,
+      -22.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1129",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -21.879999999999995,
+      -22.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_222",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      129.74,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2035",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      81.61000000000001,
+      -34.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_212",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      173.56,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2215",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -45.44999999999999,
+      -23.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2384",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      141.41999999999996,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_853",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      114.0,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1562",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -123.19999999999999,
+      -30.4,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1189",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -128.45999999999998,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2147",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      5.680000000000007,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2280",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      26.819999999999993,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1697",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -9.509999999999991,
+      -48.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2363",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      128.97000000000003,
+      30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_847",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      64.25999999999999,
+      -45.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1842",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      23.439999999999998,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1023",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -102.55,
+      -28.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2362",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -9.939999999999998,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_731",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      97.88,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2408",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      57.19999999999999,
+      45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2400",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      114.37,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1061",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -2.1399999999999864,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2184",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      46.099999999999994,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1498",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -69.08000000000001,
+      -38.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_178",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -27.55000000000001,
+      -22.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2401",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -1.990000000000009,
+      20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1168",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -2.4399999999999977,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_32",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      33.72,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2342",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      52.02000000000001,
+      -20.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2109",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -120.06,
+      -12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_923",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      45.95999999999998,
+      -28.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1260",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -46.30000000000001,
+      -26.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_601",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -114.41999999999996,
+      -42.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2407",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -35.889999999999986,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2292",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      2.469999999999999,
+      -14.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2500",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      17.25999999999999,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_254",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      6.259999999999991,
+      -3.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_539",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.079999999999984,
+      -45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_316",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      155.56,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_802",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      5.0,
+      30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_324",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -62.94999999999999,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1594",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -126.44,
+      -24.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1739",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      21.620000000000005,
+      -26.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1984",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -19.560000000000002,
+      -28.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_436",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      23.370000000000005,
+      35.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2202",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -97.25,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1274",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -112.24000000000001,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1139",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      104.42000000000002,
+      -16.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2133",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      84.55000000000001,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1200",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      48.889999999999986,
+      -32.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1232",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      1.3600000000000136,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_509",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      76.36000000000001,
+      -22.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_729",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -19.639999999999986,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2278",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      46.04000000000002,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_983",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      24.879999999999995,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1485",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -24.24000000000001,
+      -32.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2188",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      64.42000000000002,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2181",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -20.129999999999995,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1314",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -102.25999999999999,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1824",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -130.13,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2170",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      44.379999999999995,
+      45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_242",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      72.32,
+      -46.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1372",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      139.05,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2149",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -126.55000000000001,
+      -12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_841",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      165.31,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_4",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      123.40999999999997,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2373",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      28.129999999999995,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1282",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -113.0,
+      -14.4,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1781",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      139.23000000000002,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2082",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      20.05000000000001,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2294",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      132.05,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_641",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      20.28,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2185",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      61.58000000000004,
+      -44.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_330",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      24.319999999999993,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1820",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -23.19999999999999,
+      -23.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_857",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -37.71000000000001,
+      16.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1552",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      9.080000000000013,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1749",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      131.73000000000002,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2416",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      31.00999999999999,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1208",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -68.10000000000002,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2137",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -69.62,
+      20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_256",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -131.68,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1954",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      43.75,
+      -22.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1414",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      51.99000000000001,
+      35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_683",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      82.57999999999998,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1544",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -78.17,
+      -16.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1160",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      36.44,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_808",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -42.49000000000001,
+      -4.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2174",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      2.380000000000024,
+      32.1,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_66",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -55.74000000000001,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_345",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      39.44,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_784",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -83.21,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1932",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -15.069999999999993,
+      -45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_110",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -39.839999999999975,
+      -21.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_0",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      43.120000000000005,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_752",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      134.74,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1137",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -84.48,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1492",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      25.860000000000014,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1664",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      95.82,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1133",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      2.1899999999999977,
+      -45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2410",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      8.120000000000005,
+      -18.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_284",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      113.86000000000001,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2438",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      12.939999999999998,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1021",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -37.68000000000001,
+      -1.6,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_818",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -48.420000000000016,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_571",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -61.41999999999999,
+      -38.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1709",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      7.189999999999998,
+      -22.4,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_238",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -20.44999999999999,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2511",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      132.82,
+      -13.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2313",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -38.22999999999999,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_766",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -25.689999999999998,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2368",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -148.87,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2248",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      137.2,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2092",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -82.66999999999996,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_342",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      15.310000000000002,
+      20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1502",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -153.06,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_735",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      31.879999999999995,
+      -14.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2551",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      121.86000000000001,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_200",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      13.47999999999999,
+      -1.1,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1182",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      59.47000000000003,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_832",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -22.329999999999984,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_816",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -63.44,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2525",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -175.99,
+      15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_385",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -19.69999999999999,
+      -35.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1640",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      18.419999999999987,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2090",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      44.69,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2377",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      3.0600000000000023,
+      -23.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_619",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      120.45999999999998,
+      -19.1,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1510",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -31.0,
+      -24.3,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2358",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      125.12,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1172",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      119.99000000000001,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1834",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -12.689999999999998,
+      -45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2456",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -132.51,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1157",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -88.99000000000001,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_806",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -89.51999999999998,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2262",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      96.86000000000001,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1262",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      114.42000000000002,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2191",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      102.37,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1622",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -93.36000000000001,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1816",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      6.060000000000002,
+      -42.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_399",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      70.92000000000002,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2242",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      133.19,
+      14.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2298",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      8.980000000000018,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1976",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      93.18,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1097",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      33.94,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1145",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      65.13,
+      -18.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2187",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -76.81,
+      -39.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1336",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      126.12,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_401",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -46.34000000000003,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1602",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      25.99000000000001,
+      -12.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2196",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -110.17,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1940",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -153.66000000000003,
+      38.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2263",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      9.379999999999995,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2353",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -18.50999999999999,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2037",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -97.38,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2273",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      9.800000000000011,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1386",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      84.92000000000002,
+      -45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1425",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -26.620000000000005,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_911",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -20.25999999999999,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1396",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      10.939999999999998,
+      -42.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2455",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      95.57999999999998,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1266",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -69.39,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_855",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      77.86000000000001,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2309",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -69.55,
+      -10.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1406",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -64.79,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_149",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -135.0,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_633",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      81.19999999999999,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_76",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      151.3,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2521",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      23.77000000000001,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2005",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -99.56,
+      -14.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1119",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -111.51999999999998,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2323",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -134.12,
+      -14.7,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1494",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      31.039999999999992,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_196",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      114.55000000000001,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2520",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      12.52000000000001,
+      -15.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1131",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      41.03,
+      -40.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_24",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -77.5,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1039",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -135.23,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_112",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      127.22000000000003,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_332",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -131.32,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2542",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -1.740000000000009,
+      -45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1974",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -25.620000000000005,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2550",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -94.31,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_671",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -47.74000000000001,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2528",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      5.72999999999999,
+      -14.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1638",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -135.27999999999997,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_829",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      28.22999999999999,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2404",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      7.689999999999998,
+      -28.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1866",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      42.48000000000002,
+      -10.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1236",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      89.12,
+      -23.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1310",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -47.75999999999999,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_945",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -131.32,
+      -22.4,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2557",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -49.92999999999998,
+      -43.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_475",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -123.63,
+      -23.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1677",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -32.00999999999999,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2103",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      107.25999999999999,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1238",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -18.05000000000001,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_421",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      135.48000000000002,
+      -14.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1280",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -32.08000000000004,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2247",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -122.56,
+      -29.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2371",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      154.01,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2415",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      101.05000000000001,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_367",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -172.37,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2267",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -95.69999999999999,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2279",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -0.36000000000001364,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1771",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -154.69,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1006",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      21.340000000000003,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1115",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      161.18,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1218",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -12.180000000000007,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2527",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      7.310000000000002,
+      30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1632",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -28.289999999999992,
+      -29.4,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_645",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -28.180000000000007,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1936",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      65.32999999999998,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1256",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -33.26999999999998,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2302",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -100.69,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_142",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      28.99000000000001,
+      -18.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1113",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -91.45999999999998,
+      1.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_94",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      33.94,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_689",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -108.74000000000001,
+      -18.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2405",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -90.31,
+      -18.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1880",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -40.120000000000005,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1045",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -65.06,
+      -17.4,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_170",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -40.139999999999986,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_497",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -48.650000000000006,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2282",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -1.1999999999999886,
+      -20.4,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_846",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      111.39999999999998,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2443",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -135.36,
+      -45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1449",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -46.099999999999994,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_820",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      59.620000000000005,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2513",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -50.389999999999986,
+      -34.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2512",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -141.24,
+      -14.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2507",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      136.88,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_152",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      28.170000000000016,
+      -16.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1463",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -7.6299999999999955,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1224",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -0.8299999999999841,
+      -22.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1296",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      137.12,
+      50.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1392",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      134.94,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_748",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      40.00999999999999,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1354",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      71.5,
+      -23.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1757",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -126.42999999999999,
+      -40.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2447",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -81.44999999999999,
+      34.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_774",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -127.81,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_116",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      113.24000000000001,
+      -38.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_118",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -121.81,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2510",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -18.360000000000014,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_460",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -12.139999999999986,
+      -45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1008",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      38.54000000000002,
+      20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1715",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      137.86,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1888",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      79.75999999999999,
+      32.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2039",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      145.88,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_402",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      21.94999999999999,
+      -38.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_190",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      49.74000000000001,
+      -28.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1220",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -33.120000000000005,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_657",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -133.8,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1135",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -1.7800000000000011,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_651",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -0.060000000000002274,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2096",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      104.85000000000002,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_561",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -115.62,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_979",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      81.07999999999998,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1944",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      105.04000000000002,
+      -39.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1972",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      43.02999999999997,
+      -22.4,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_915",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      137.54999999999995,
+      -16.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_927",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -135.11,
+      -23.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2403",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -108.76999999999998,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2339",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      61.59,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2393",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -32.25999999999999,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_84",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      147.68,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2396",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -16.25999999999999,
+      -33.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_551",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -136.57999999999998,
+      -28.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2291",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -135.81,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2250",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -69.0,
+      -28.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_617",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      86.25999999999999,
+      -32.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2472",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      156.73000000000002,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_547",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      64.17000000000002,
+      -43.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_597",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.86000000000001,
+      28.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_741",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      3.3600000000000136,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2481",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -5.8799999999999955,
+      -13.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_895",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -120.94,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1675",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -42.620000000000005,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1537",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -75.50999999999999,
+      -30.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1366",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      27.409999999999968,
+      -14.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_493",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -145.58,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1240",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      58.66,
+      20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1025",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      167.45,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_344",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      33.139999999999986,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2344",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      96.23000000000002,
+      -44.2,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_433",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      123.60000000000002,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2450",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -30.25,
+      -40.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_800",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -51.51999999999998,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_102",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -129.87,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_20",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      94.15999999999997,
+      -22.5,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2381",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      70.0,
+      -26.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2338",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -52.55,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2265",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      63.75,
+      -28.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_643",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -13.219999999999999,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_70",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      129.94,
+      -22.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1556",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -64.87,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1159",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      43.29000000000002,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_609",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -69.94,
+      -45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_725",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -19.75999999999999,
+      -37.1,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1785",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      27.99000000000001,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1620",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -77.24000000000001,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_180",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -133.70999999999998,
+      -16.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1527",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -2.8000000000000114,
+      -16.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2444",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      16.99000000000001,
+      -30.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1830",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      25.80000000000001,
+      15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1608",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      156.0,
+      -30.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1178",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -86.52000000000001,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1101",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      30.329999999999984,
+      -50.4,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_220",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -142.06,
+      -32.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1420",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -72.07,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1848",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -93.55000000000001,
+      30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1306",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      43.49000000000001,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_310",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -100.14,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1360",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      96.51999999999998,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_881",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      141.8,
+      -22.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2412",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -81.95,
+      -16.5,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2296",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -72.13,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_629",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      109.94,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2117",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      149.7,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1082",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      97.57,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1264",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      119.13999999999999,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1890",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      32.120000000000005,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_577",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      89.87,
+      -44.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2495",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -58.91999999999999,
+      -28.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_252",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -31.919999999999987,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2445",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -7.689999999999998,
+      -25.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_721",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      66.69,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_318",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -172.44,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1496",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -48.19999999999999,
+      -1.6,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2199",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      16.69999999999999,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1952",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      89.74000000000001,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2072",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      99.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_515",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      91.32,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_455",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -171.03,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_639",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      78.5,
+      1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_150",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -43.620000000000005,
+      -41.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1854",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      28.730000000000018,
+      -22.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1765",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      162.94,
+      -45.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1914",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      113.57999999999998,
+      20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_786",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      39.75999999999999,
+      -39.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2206",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -58.60000000000002,
+      -16.4,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2505",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -93.00999999999999,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2340",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -64.43,
+      -1.1,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1654",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -108.87,
+      13.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1844",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -107.06,
+      -15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1648",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -74.82999999999998,
+      -39.4,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_754",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -136.38000000000002,
+      -36.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_861",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -39.05000000000001,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2320",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -123.00999999999999,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_780",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      127.75999999999999,
+      -35.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_907",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -18.55000000000001,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2269",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -60.379999999999995,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_393",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      71.00999999999999,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2493",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      66.24000000000001,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2163",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -89.88,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1358",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      129.57,
+      -20.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_883",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      56.78,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2409",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -137.99,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1254",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -64.12,
+      -14.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1350",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      4.4599999999999795,
+      -23.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1572",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      43.620000000000005,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1053",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      29.75999999999999,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2322",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -88.44,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1858",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -154.62,
+      -40.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2131",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      14.009999999999991,
+      -1.8,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_2088",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -7.6200000000000045,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1057",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      65.62,
+      -38.5,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_943",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      16.180000000000007,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1868",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      37.110000000000014,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "aprs_test_1067",
+   "type": "ALLO",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -34.04999999999998,
+      -23.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  }
+ ],
+ "sec_total": 0.0020732879638671875
+}

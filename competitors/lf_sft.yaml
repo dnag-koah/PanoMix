@@ -1,0 +1,30 @@
+# Mẫu LLaMA-Factory 0.9.x cho SFT LoRA "chỉ đáp án cuối" của đối thủ (HVS-3B, PanoSeeker-like); xem common.lf_sft_cmd.
+# Phần còn thiếu (model_name_or_path, template, dataset, eval_dataset, dataset_dir, media_dir, output_dir) truyền dạng key=value.
+# Siêu tham số LoRA giống Ours-train (train/lf_verify.yaml) để công bằng; số bước đặt bằng max_steps theo ngân sách GPU-giờ
+# (Task 2B.6 bước 6), chọn checkpoint bằng độ chính xác dev (lf_predict), không bằng loss dev.
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_rank: 16
+lora_target: all
+freeze_vision_tower: true
+trust_remote_code: true
+image_max_pixels: 2097152  # 2048x1024, như mọi VLM khác (ruling 25, common.IMAGE_MAX_PIXELS)
+cutoff_len: 4096
+overwrite_cache: true
+preprocessing_num_workers: 8
+dataloader_num_workers: 4
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+gradient_checkpointing: true
+learning_rate: 1.0e-4
+lr_scheduler_type: cosine
+warmup_ratio: 0.03
+num_train_epochs: 1.0
+bf16: true
+seed: 0
+logging_steps: 20
+save_strategy: steps
+save_steps: 500
+save_only_model: true
+report_to: none

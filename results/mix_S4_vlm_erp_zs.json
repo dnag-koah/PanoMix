@@ -1,0 +1,11847 @@
+{
+ "rows": [
+  {
+   "id": "hstar_1_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      90.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8513460159301758
+  },
+  {
+   "id": "hstar_1_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.34247779846191406
+  },
+  {
+   "id": "hstar_2_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -45.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8091821670532227
+  },
+  {
+   "id": "hstar_3_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7949497699737549
+  },
+  {
+   "id": "hstar_4_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.6840019226074219
+  },
+  {
+   "id": "hstar_5_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.793032169342041
+  },
+  {
+   "id": "hstar_6_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "ask",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.6842999458312988
+  },
+  {
+   "id": "hstar_7_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      45.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7938740253448486
+  },
+  {
+   "id": "hstar_8_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      95.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7879981994628906
+  },
+  {
+   "id": "hstar_9_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      45.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8096103668212891
+  },
+  {
+   "id": "hstar_9_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -60.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.4766709804534912
+  },
+  {
+   "id": "hstar_9_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.474684476852417
+  },
+  {
+   "id": "hstar_10_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8219945430755615
+  },
+  {
+   "id": "hstar_11_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      110.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      130.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      140.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      150.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      160.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      170.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -170.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -160.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -150.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -140.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -130.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -110.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -90.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -80.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -70.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -60.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 3.577653408050537
+  },
+  {
+   "id": "hstar_12_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7948901653289795
+  },
+  {
+   "id": "hstar_13_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8014521598815918
+  },
+  {
+   "id": "hstar_14_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8076803684234619
+  },
+  {
+   "id": "hstar_15_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7894198894500732
+  },
+  {
+   "id": "hstar_16_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8057076930999756
+  },
+  {
+   "id": "hstar_17_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8097593784332275
+  },
+  {
+   "id": "hstar_18_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      87.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7926974296569824
+  },
+  {
+   "id": "hstar_18_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.3577117919921875
+  },
+  {
+   "id": "hstar_18_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.3571488857269287
+  },
+  {
+   "id": "hstar_19_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6958472728729248
+  },
+  {
+   "id": "hstar_20_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6975233554840088
+  },
+  {
+   "id": "hstar_21_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5953853130340576
+  },
+  {
+   "id": "hstar_22_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7582712173461914
+  },
+  {
+   "id": "hstar_23_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6867420673370361
+  },
+  {
+   "id": "hstar_24_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8619446754455566
+  },
+  {
+   "id": "hstar_25_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6856465339660645
+  },
+  {
+   "id": "hstar_26_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "ask",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.4731626510620117
+  },
+  {
+   "id": "hstar_27_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5781848430633545
+  },
+  {
+   "id": "hstar_27_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.25570082664489746
+  },
+  {
+   "id": "hstar_28_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -45.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6026501655578613
+  },
+  {
+   "id": "hstar_29_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      95.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      97.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.759239912033081
+  },
+  {
+   "id": "hstar_30_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5877687931060791
+  },
+  {
+   "id": "hstar_30_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -137.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.2576942443847656
+  },
+  {
+   "id": "hstar_31_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      67.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5915322303771973
+  },
+  {
+   "id": "hstar_32_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      25.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5993409156799316
+  },
+  {
+   "id": "hstar_33_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      -0.5,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5763914585113525
+  },
+  {
+   "id": "hstar_34_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5976858139038086
+  },
+  {
+   "id": "hstar_35_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5863518714904785
+  },
+  {
+   "id": "hstar_36_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      145.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5975537300109863
+  },
+  {
+   "id": "hstar_36_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.15329861640930176
+  },
+  {
+   "id": "hstar_37_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7453954219818115
+  },
+  {
+   "id": "hstar_38_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6809225082397461
+  },
+  {
+   "id": "hstar_39_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5874447822570801
+  },
+  {
+   "id": "hstar_40_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6909515857696533
+  },
+  {
+   "id": "hstar_41_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6807785034179688
+  },
+  {
+   "id": "hstar_42_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6845552921295166
+  },
+  {
+   "id": "hstar_42_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      135.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.3488283157348633
+  },
+  {
+   "id": "hstar_43_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      75.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6843645572662354
+  },
+  {
+   "id": "hstar_44_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5658383369445801
+  },
+  {
+   "id": "hstar_45_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6817958354949951
+  },
+  {
+   "id": "hstar_45_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.22612285614013672
+  },
+  {
+   "id": "hstar_46_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6933255195617676
+  },
+  {
+   "id": "hstar_47_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      135.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.69712233543396
+  },
+  {
+   "id": "hstar_48_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      70.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6838316917419434
+  },
+  {
+   "id": "hstar_49_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5900218486785889
+  },
+  {
+   "id": "hstar_50_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5935883522033691
+  },
+  {
+   "id": "hstar_51_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7551825046539307
+  },
+  {
+   "id": "hstar_51_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      40.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.4376094341278076
+  },
+  {
+   "id": "hstar_52_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.69443678855896
+  },
+  {
+   "id": "hstar_53_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6966347694396973
+  },
+  {
+   "id": "hstar_54_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6716892719268799
+  },
+  {
+   "id": "hstar_54_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      -0.5,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.3273930549621582
+  },
+  {
+   "id": "hstar_55_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -32.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7949347496032715
+  },
+  {
+   "id": "hstar_56_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6742348670959473
+  },
+  {
+   "id": "hstar_56_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      88.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.3391554355621338
+  },
+  {
+   "id": "hstar_57_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6858131885528564
+  },
+  {
+   "id": "hstar_58_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.683053731918335
+  },
+  {
+   "id": "hstar_59_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.6995725631713867
+  },
+  {
+   "id": "hstar_59_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.448192834854126
+  },
+  {
+   "id": "hstar_60_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6815392971038818
+  },
+  {
+   "id": "hstar_61_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6801679134368896
+  },
+  {
+   "id": "hstar_62_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5647938251495361
+  },
+  {
+   "id": "hstar_63_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5881609916687012
+  },
+  {
+   "id": "hstar_63_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "ask",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.24667072296142578
+  },
+  {
+   "id": "hstar_64_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      70.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6017167568206787
+  },
+  {
+   "id": "hstar_65_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6108107566833496
+  },
+  {
+   "id": "hstar_65_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.16611552238464355
+  },
+  {
+   "id": "hstar_66_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.610386848449707
+  },
+  {
+   "id": "hstar_66_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.26825571060180664
+  },
+  {
+   "id": "hstar_67_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -130.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6213302612304688
+  },
+  {
+   "id": "hstar_68_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5072219371795654
+  },
+  {
+   "id": "hstar_69_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5078508853912354
+  },
+  {
+   "id": "hstar_70_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8350005149841309
+  },
+  {
+   "id": "hstar_71_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6233322620391846
+  },
+  {
+   "id": "hstar_72_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6022493839263916
+  },
+  {
+   "id": "hstar_73_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -165.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6095066070556641
+  },
+  {
+   "id": "hstar_74_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.6972947120666504
+  },
+  {
+   "id": "hstar_74_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.34889674186706543
+  },
+  {
+   "id": "hstar_75_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -30.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6112232208251953
+  },
+  {
+   "id": "hstar_76_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -30.0,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6219339370727539
+  },
+  {
+   "id": "hstar_77_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5984196662902832
+  },
+  {
+   "id": "hstar_78_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      145.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6140947341918945
+  },
+  {
+   "id": "hstar_79_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -60.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6273436546325684
+  },
+  {
+   "id": "hstar_79_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.16723394393920898
+  },
+  {
+   "id": "hstar_80_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      70.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8261263370513916
+  },
+  {
+   "id": "hstar_81_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.7301769256591797
+  },
+  {
+   "id": "hstar_82_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 3.6190032958984375
+  },
+  {
+   "id": "hstar_83_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.7319421768188477
+  },
+  {
+   "id": "hstar_84_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      80.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8186829090118408
+  },
+  {
+   "id": "hstar_85_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7822000980377197
+  },
+  {
+   "id": "hstar_85_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.41918206214904785
+  },
+  {
+   "id": "hstar_85_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      170.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.44217348098754883
+  },
+  {
+   "id": "hstar_85_3",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.3397953510284424
+  },
+  {
+   "id": "hstar_86_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8116316795349121
+  },
+  {
+   "id": "hstar_87_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8282349109649658
+  },
+  {
+   "id": "hstar_88_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.7298448085784912
+  },
+  {
+   "id": "hstar_89_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8257350921630859
+  },
+  {
+   "id": "hstar_90_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      88.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8186445236206055
+  },
+  {
+   "id": "hstar_91_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.7294487953186035
+  },
+  {
+   "id": "hstar_92_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.7329862117767334
+  },
+  {
+   "id": "hstar_93_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      78.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7842245101928711
+  },
+  {
+   "id": "hstar_93_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      95.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.4325711727142334
+  },
+  {
+   "id": "hstar_93_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -65.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.4433915615081787
+  },
+  {
+   "id": "hstar_93_3",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      87.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.4333333969116211
+  },
+  {
+   "id": "hstar_94_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      60.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8222122192382812
+  },
+  {
+   "id": "hstar_95_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8220758438110352
+  },
+  {
+   "id": "hstar_96_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      50.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.829859733581543
+  },
+  {
+   "id": "hstar_97_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      50.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      55.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.9878015518188477
+  },
+  {
+   "id": "hstar_98_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      43.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8235025405883789
+  },
+  {
+   "id": "hstar_99_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8181247711181641
+  },
+  {
+   "id": "hstar_100_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8217549324035645
+  },
+  {
+   "id": "hstar_101_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      53.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.83394455909729
+  },
+  {
+   "id": "hstar_102_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      66.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8197169303894043
+  },
+  {
+   "id": "hstar_103_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -20.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8303492069244385
+  },
+  {
+   "id": "hstar_104_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      93.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7874329090118408
+  },
+  {
+   "id": "hstar_104_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.347017765045166
+  },
+  {
+   "id": "hstar_104_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      93.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.4335033893585205
+  },
+  {
+   "id": "hstar_105_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      90.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -90.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.9882562160491943
+  },
+  {
+   "id": "hstar_106_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      50.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8215453624725342
+  },
+  {
+   "id": "hstar_107_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      115.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8327784538269043
+  },
+  {
+   "id": "hstar_108_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -110.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8383376598358154
+  },
+  {
+   "id": "hstar_109_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8095171451568604
+  },
+  {
+   "id": "hstar_110_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      70.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8318653106689453
+  },
+  {
+   "id": "hstar_111_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      80.0,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8314554691314697
+  },
+  {
+   "id": "hstar_112_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      135.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.838010311126709
+  },
+  {
+   "id": "hstar_113_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8128724098205566
+  },
+  {
+   "id": "hstar_114_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      73.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8155002593994141
+  },
+  {
+   "id": "hstar_115_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      87.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8174376487731934
+  },
+  {
+   "id": "hstar_116_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -90.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8360648155212402
+  },
+  {
+   "id": "hstar_117_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      93.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8193461894989014
+  },
+  {
+   "id": "hstar_118_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.7322771549224854
+  },
+  {
+   "id": "hstar_119_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      63.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7792384624481201
+  },
+  {
+   "id": "hstar_120_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      125.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8183135986328125
+  },
+  {
+   "id": "hstar_121_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -95.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7053883075714111
+  },
+  {
+   "id": "hstar_122_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -120.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6917283535003662
+  },
+  {
+   "id": "hstar_122_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      25.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.33719730377197266
+  },
+  {
+   "id": "hstar_122_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.3373558521270752
+  },
+  {
+   "id": "hstar_123_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      85.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6782190799713135
+  },
+  {
+   "id": "hstar_123_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      85.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      85.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5063698291778564
+  },
+  {
+   "id": "hstar_123_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.3231241703033447
+  },
+  {
+   "id": "hstar_124_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6820006370544434
+  },
+  {
+   "id": "hstar_125_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      157.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6884016990661621
+  },
+  {
+   "id": "hstar_126_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6918597221374512
+  },
+  {
+   "id": "hstar_126_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -135.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.3491847515106201
+  },
+  {
+   "id": "hstar_126_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.33490657806396484
+  },
+  {
+   "id": "hstar_127_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.682438850402832
+  },
+  {
+   "id": "hstar_128_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      90.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6896095275878906
+  },
+  {
+   "id": "hstar_129_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6759366989135742
+  },
+  {
+   "id": "hstar_130_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7685401439666748
+  },
+  {
+   "id": "hstar_130_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.4281303882598877
+  },
+  {
+   "id": "hstar_131_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      73.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6796298027038574
+  },
+  {
+   "id": "hstar_132_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      95.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6866810321807861
+  },
+  {
+   "id": "hstar_133_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6783039569854736
+  },
+  {
+   "id": "hstar_134_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6667022705078125
+  },
+  {
+   "id": "hstar_135_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6777496337890625
+  },
+  {
+   "id": "hstar_135_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.32378149032592773
+  },
+  {
+   "id": "hstar_136_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      96.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6861960887908936
+  },
+  {
+   "id": "hstar_137_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -90.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6895449161529541
+  },
+  {
+   "id": "hstar_137_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.32272863388061523
+  },
+  {
+   "id": "hstar_138_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5859785079956055
+  },
+  {
+   "id": "hstar_139_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      85.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6826086044311523
+  },
+  {
+   "id": "hstar_140_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      70.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6772720813751221
+  },
+  {
+   "id": "hstar_140_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      90.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.33510565757751465
+  },
+  {
+   "id": "hstar_141_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      88.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6786637306213379
+  },
+  {
+   "id": "hstar_142_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      27.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6819601058959961
+  },
+  {
+   "id": "hstar_143_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -163.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6936500072479248
+  },
+  {
+   "id": "hstar_144_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      135.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6910004615783691
+  },
+  {
+   "id": "hstar_144_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      27.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.3478364944458008
+  },
+  {
+   "id": "hstar_145_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      40.0,
+      90.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7586257457733154
+  },
+  {
+   "id": "hstar_145_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.33533239364624023
+  },
+  {
+   "id": "hstar_146_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6951131820678711
+  },
+  {
+   "id": "hstar_146_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      78.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.335460901260376
+  },
+  {
+   "id": "hstar_146_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      65.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.34695005416870117
+  },
+  {
+   "id": "hstar_147_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6706068515777588
+  },
+  {
+   "id": "hstar_147_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.24382805824279785
+  },
+  {
+   "id": "hstar_148_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      55.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6912109851837158
+  },
+  {
+   "id": "hstar_149_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -60.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6870021820068359
+  },
+  {
+   "id": "hstar_150_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6938552856445312
+  },
+  {
+   "id": "hstar_150_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.3603849411010742
+  },
+  {
+   "id": "hstar_150_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -150.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.3482823371887207
+  },
+  {
+   "id": "hstar_150_3",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      165.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.35041284561157227
+  },
+  {
+   "id": "hstar_151_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6768796443939209
+  },
+  {
+   "id": "hstar_151_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.3367898464202881
+  },
+  {
+   "id": "hstar_151_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      58.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.3363924026489258
+  },
+  {
+   "id": "hstar_152_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6798343658447266
+  },
+  {
+   "id": "hstar_153_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      46.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6867341995239258
+  },
+  {
+   "id": "hstar_153_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.3254728317260742
+  },
+  {
+   "id": "hstar_154_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6948258876800537
+  },
+  {
+   "id": "hstar_154_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -75.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.35832715034484863
+  },
+  {
+   "id": "hstar_155_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      175.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -175.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8776123523712158
+  },
+  {
+   "id": "hstar_156_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -165.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7084283828735352
+  },
+  {
+   "id": "hstar_157_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      175.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.718437671661377
+  },
+  {
+   "id": "hstar_158_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6716043949127197
+  },
+  {
+   "id": "hstar_159_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      118.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6949672698974609
+  },
+  {
+   "id": "hstar_159_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      85.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.3398926258087158
+  },
+  {
+   "id": "hstar_160_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      105.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7755012512207031
+  },
+  {
+   "id": "hstar_160_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      97.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.4197556972503662
+  },
+  {
+   "id": "hstar_160_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      87.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.419985294342041
+  },
+  {
+   "id": "hstar_161_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      145.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.690662145614624
+  },
+  {
+   "id": "hstar_162_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -45.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6889553070068359
+  },
+  {
+   "id": "hstar_163_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.716839075088501
+  },
+  {
+   "id": "hstar_164_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -75.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6996581554412842
+  },
+  {
+   "id": "hstar_165_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6697361469268799
+  },
+  {
+   "id": "hstar_166_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      75.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6770427227020264
+  },
+  {
+   "id": "hstar_167_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      55.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.817267894744873
+  },
+  {
+   "id": "hstar_168_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      25.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.687718391418457
+  },
+  {
+   "id": "hstar_168_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.33684349060058594
+  },
+  {
+   "id": "hstar_169_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      157.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.693389892578125
+  },
+  {
+   "id": "hstar_170_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      140.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6931426525115967
+  },
+  {
+   "id": "hstar_171_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      125.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.9987914562225342
+  },
+  {
+   "id": "hstar_172_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8195497989654541
+  },
+  {
+   "id": "hstar_173_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      140.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      160.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -160.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -140.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -80.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -60.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -40.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -20.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      20.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      40.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      60.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      80.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      140.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      160.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 3.607131242752075
+  },
+  {
+   "id": "hstar_174_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8148767948150635
+  },
+  {
+   "id": "hstar_175_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      150.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6997218132019043
+  },
+  {
+   "id": "hstar_176_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      92.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8048145771026611
+  },
+  {
+   "id": "hstar_177_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      49.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8180863857269287
+  },
+  {
+   "id": "hstar_178_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      150.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8273191452026367
+  },
+  {
+   "id": "hstar_179_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      170.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8310971260070801
+  },
+  {
+   "id": "hstar_180_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.81644606590271
+  },
+  {
+   "id": "hstar_181_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      39.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8165631294250488
+  },
+  {
+   "id": "hstar_182_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      53.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8169028759002686
+  },
+  {
+   "id": "hstar_183_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8199906349182129
+  },
+  {
+   "id": "hstar_184_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8243656158447266
+  },
+  {
+   "id": "hstar_185_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8199315071105957
+  },
+  {
+   "id": "hstar_186_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.692793607711792
+  },
+  {
+   "id": "hstar_187_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8121795654296875
+  },
+  {
+   "id": "hstar_188_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      45.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8273701667785645
+  },
+  {
+   "id": "hstar_189_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      41.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.817108154296875
+  },
+  {
+   "id": "hstar_190_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5986814498901367
+  },
+  {
+   "id": "hstar_191_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8075234889984131
+  },
+  {
+   "id": "hstar_192_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.7333145141601562
+  },
+  {
+   "id": "hstar_193_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8180406093597412
+  },
+  {
+   "id": "hstar_194_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      39.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8191838264465332
+  },
+  {
+   "id": "hstar_195_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.7280077934265137
+  },
+  {
+   "id": "hstar_196_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      37.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8192276954650879
+  },
+  {
+   "id": "hstar_197_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      82.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.8218295574188232
+  },
+  {
+   "id": "hstar_198_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -175.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.832510232925415
+  },
+  {
+   "id": "hstar_199_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5415024757385254
+  },
+  {
+   "id": "hstar_199_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      85.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.19277429580688477
+  },
+  {
+   "id": "hstar_200_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "ask",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5474750995635986
+  },
+  {
+   "id": "hstar_200_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.2861959934234619
+  },
+  {
+   "id": "hstar_200_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.2860429286956787
+  },
+  {
+   "id": "hstar_201_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6860287189483643
+  },
+  {
+   "id": "hstar_202_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6322429180145264
+  },
+  {
+   "id": "hstar_203_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6241562366485596
+  },
+  {
+   "id": "hstar_204_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6249489784240723
+  },
+  {
+   "id": "hstar_205_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      42.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      45.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      48.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      51.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      54.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      57.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      60.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      63.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      66.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      69.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      72.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      75.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      78.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      81.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      84.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      87.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      90.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      93.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      96.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      99.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      102.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 3.420602321624756
+  },
+  {
+   "id": "hstar_206_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6288197040557861
+  },
+  {
+   "id": "hstar_207_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.652580738067627
+  },
+  {
+   "id": "hstar_208_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6306970119476318
+  },
+  {
+   "id": "hstar_209_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6439015865325928
+  },
+  {
+   "id": "hstar_210_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5326986312866211
+  },
+  {
+   "id": "hstar_211_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6415765285491943
+  },
+  {
+   "id": "hstar_212_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      70.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6306345462799072
+  },
+  {
+   "id": "hstar_212_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.29515719413757324
+  },
+  {
+   "id": "hstar_213_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      68.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6238248348236084
+  },
+  {
+   "id": "hstar_214_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5139913558959961
+  },
+  {
+   "id": "hstar_215_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      70.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6316652297973633
+  },
+  {
+   "id": "hstar_216_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6319093704223633
+  },
+  {
+   "id": "hstar_217_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5897996425628662
+  },
+  {
+   "id": "hstar_217_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.32613396644592285
+  },
+  {
+   "id": "hstar_218_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.693678617477417
+  },
+  {
+   "id": "hstar_218_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.24536371231079102
+  },
+  {
+   "id": "hstar_219_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      -0.5,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6651811599731445
+  },
+  {
+   "id": "hstar_219_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.24485015869140625
+  },
+  {
+   "id": "hstar_220_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6709127426147461
+  },
+  {
+   "id": "hstar_221_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5870230197906494
+  },
+  {
+   "id": "hstar_222_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7579641342163086
+  },
+  {
+   "id": "hstar_222_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      25.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.41634654998779297
+  },
+  {
+   "id": "hstar_222_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      135.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.42867279052734375
+  },
+  {
+   "id": "hstar_223_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6960556507110596
+  },
+  {
+   "id": "hstar_224_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6861469745635986
+  },
+  {
+   "id": "hstar_225_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6955780982971191
+  },
+  {
+   "id": "hstar_226_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      47.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6825978755950928
+  },
+  {
+   "id": "hstar_227_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6894752979278564
+  },
+  {
+   "id": "hstar_228_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6954383850097656
+  },
+  {
+   "id": "hstar_229_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.69000244140625
+  },
+  {
+   "id": "hstar_230_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.600182294845581
+  },
+  {
+   "id": "hstar_231_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      92.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5869688987731934
+  },
+  {
+   "id": "hstar_232_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6044096946716309
+  },
+  {
+   "id": "hstar_233_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5003302097320557
+  },
+  {
+   "id": "hstar_234_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      170.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6034419536590576
+  },
+  {
+   "id": "hstar_235_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.4962449073791504
+  },
+  {
+   "id": "hstar_236_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.587256908416748
+  },
+  {
+   "id": "hstar_237_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5766396522521973
+  },
+  {
+   "id": "hstar_238_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5925872325897217
+  },
+  {
+   "id": "hstar_239_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6032187938690186
+  },
+  {
+   "id": "hstar_239_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.15459346771240234
+  },
+  {
+   "id": "hstar_240_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5912854671478271
+  },
+  {
+   "id": "hstar_241_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5934677124023438
+  },
+  {
+   "id": "hstar_242_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.575897216796875
+  },
+  {
+   "id": "hstar_243_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6006762981414795
+  },
+  {
+   "id": "hstar_244_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5887763500213623
+  },
+  {
+   "id": "hstar_245_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.4968984127044678
+  },
+  {
+   "id": "hstar_245_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.25807809829711914
+  },
+  {
+   "id": "hstar_245_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.2458205223083496
+  },
+  {
+   "id": "hstar_246_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5983636379241943
+  },
+  {
+   "id": "hstar_247_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      88.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5901951789855957
+  },
+  {
+   "id": "hstar_248_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.4955463409423828
+  },
+  {
+   "id": "hstar_249_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.4953298568725586
+  },
+  {
+   "id": "hstar_250_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5909016132354736
+  },
+  {
+   "id": "hstar_251_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5893881320953369
+  },
+  {
+   "id": "hstar_252_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      6.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5797193050384521
+  },
+  {
+   "id": "hstar_252_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      57.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24472713470458984
+  },
+  {
+   "id": "hstar_253_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.587691068649292
+  },
+  {
+   "id": "hstar_254_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -160.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6002790927886963
+  },
+  {
+   "id": "hstar_254_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24506282806396484
+  },
+  {
+   "id": "hstar_255_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5741431713104248
+  },
+  {
+   "id": "hstar_256_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5795109272003174
+  },
+  {
+   "id": "hstar_256_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.2439258098602295
+  },
+  {
+   "id": "hstar_257_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.597344160079956
+  },
+  {
+   "id": "hstar_258_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5748021602630615
+  },
+  {
+   "id": "hstar_259_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.47336673736572266
+  },
+  {
+   "id": "hstar_260_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.597346305847168
+  },
+  {
+   "id": "hstar_261_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5988583564758301
+  },
+  {
+   "id": "hstar_262_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5875067710876465
+  },
+  {
+   "id": "hstar_263_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.584991455078125
+  },
+  {
+   "id": "hstar_264_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.60257887840271
+  },
+  {
+   "id": "hstar_265_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 3.3779380321502686
+  },
+  {
+   "id": "hstar_266_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.595761775970459
+  },
+  {
+   "id": "hstar_267_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.566166877746582
+  },
+  {
+   "id": "hstar_268_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5743072032928467
+  },
+  {
+   "id": "hstar_269_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5978889465332031
+  },
+  {
+   "id": "hstar_270_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.575545072555542
+  },
+  {
+   "id": "hstar_271_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5888986587524414
+  },
+  {
+   "id": "hstar_272_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.4849410057067871
+  },
+  {
+   "id": "hstar_273_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5934600830078125
+  },
+  {
+   "id": "hstar_274_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.589810848236084
+  },
+  {
+   "id": "hstar_275_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7853572368621826
+  },
+  {
+   "id": "hstar_275_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.4313509464263916
+  },
+  {
+   "id": "hstar_276_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5814671516418457
+  },
+  {
+   "id": "hstar_277_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5993804931640625
+  },
+  {
+   "id": "hstar_278_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5801610946655273
+  },
+  {
+   "id": "hstar_279_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5917253494262695
+  },
+  {
+   "id": "hstar_280_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.47545456886291504
+  },
+  {
+   "id": "hstar_281_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5879106521606445
+  },
+  {
+   "id": "hstar_282_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5890452861785889
+  },
+  {
+   "id": "hstar_282_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.23759889602661133
+  },
+  {
+   "id": "hstar_283_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5889122486114502
+  },
+  {
+   "id": "hstar_284_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      50.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5926811695098877
+  },
+  {
+   "id": "hstar_285_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.4988079071044922
+  },
+  {
+   "id": "hstar_286_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.579007625579834
+  },
+  {
+   "id": "hstar_286_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.25340867042541504
+  },
+  {
+   "id": "hstar_287_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5890030860900879
+  },
+  {
+   "id": "hstar_287_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.15514802932739258
+  },
+  {
+   "id": "hstar_287_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.1561145782470703
+  },
+  {
+   "id": "hstar_288_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5889699459075928
+  },
+  {
+   "id": "hstar_289_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5905497074127197
+  },
+  {
+   "id": "hstar_290_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5785911083221436
+  },
+  {
+   "id": "hstar_291_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6025276184082031
+  },
+  {
+   "id": "hstar_292_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5948576927185059
+  },
+  {
+   "id": "hstar_293_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      60.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5888421535491943
+  },
+  {
+   "id": "hstar_294_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      58.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5928981304168701
+  },
+  {
+   "id": "hstar_295_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      3.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5793721675872803
+  },
+  {
+   "id": "hstar_296_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      25.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6022810935974121
+  },
+  {
+   "id": "hstar_297_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      15.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5920419692993164
+  },
+  {
+   "id": "hstar_298_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.592461109161377
+  },
+  {
+   "id": "hstar_299_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      56.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5896968841552734
+  },
+  {
+   "id": "hstar_300_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      53.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5923299789428711
+  },
+  {
+   "id": "hstar_301_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      45.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5908107757568359
+  },
+  {
+   "id": "hstar_302_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -45.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6026930809020996
+  },
+  {
+   "id": "hstar_303_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.592177152633667
+  },
+  {
+   "id": "hstar_304_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      97.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5990049839019775
+  },
+  {
+   "id": "hstar_305_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.4976494312286377
+  },
+  {
+   "id": "hstar_306_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      28.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5924830436706543
+  },
+  {
+   "id": "hstar_307_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.68520188331604
+  },
+  {
+   "id": "hstar_308_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.7032580375671387
+  },
+  {
+   "id": "hstar_309_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.678502082824707
+  },
+  {
+   "id": "hstar_310_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      93.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.677786111831665
+  },
+  {
+   "id": "hstar_311_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      88.0,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.689427375793457
+  },
+  {
+   "id": "hstar_312_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6708428859710693
+  },
+  {
+   "id": "hstar_313_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      105.0,
+      15.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.700310230255127
+  },
+  {
+   "id": "hstar_314_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5897698402404785
+  },
+  {
+   "id": "hstar_315_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5670521259307861
+  },
+  {
+   "id": "hstar_316_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6910614967346191
+  },
+  {
+   "id": "hstar_317_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5640532970428467
+  },
+  {
+   "id": "hstar_318_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6895649433135986
+  },
+  {
+   "id": "hstar_319_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6802866458892822
+  },
+  {
+   "id": "hstar_320_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6778013706207275
+  },
+  {
+   "id": "hstar_321_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6896238327026367
+  },
+  {
+   "id": "hstar_322_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -130.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6892926692962646
+  },
+  {
+   "id": "hstar_323_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6789393424987793
+  },
+  {
+   "id": "hstar_324_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      12.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6817150115966797
+  },
+  {
+   "id": "hstar_325_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5871686935424805
+  },
+  {
+   "id": "hstar_326_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6918659210205078
+  },
+  {
+   "id": "hstar_327_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      25.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6768782138824463
+  },
+  {
+   "id": "hstar_328_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6908972263336182
+  },
+  {
+   "id": "hstar_329_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      87.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5871379375457764
+  },
+  {
+   "id": "hstar_330_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      70.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6802165508270264
+  },
+  {
+   "id": "hstar_331_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -48.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6914715766906738
+  },
+  {
+   "id": "hstar_332_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6775307655334473
+  },
+  {
+   "id": "hstar_333_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      98.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5940837860107422
+  },
+  {
+   "id": "hstar_334_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.680553674697876
+  },
+  {
+   "id": "hstar_335_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5646913051605225
+  },
+  {
+   "id": "hstar_336_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5848150253295898
+  },
+  {
+   "id": "hstar_337_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6776120662689209
+  },
+  {
+   "id": "hstar_338_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6793136596679688
+  },
+  {
+   "id": "hstar_339_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      95.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6789929866790771
+  },
+  {
+   "id": "hstar_340_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      87.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6763641834259033
+  },
+  {
+   "id": "hstar_341_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      73.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.678058385848999
+  },
+  {
+   "id": "hstar_342_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5621597766876221
+  },
+  {
+   "id": "hstar_343_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6816844940185547
+  },
+  {
+   "id": "hstar_344_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5868265628814697
+  },
+  {
+   "id": "hstar_345_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      145.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6949248313903809
+  },
+  {
+   "id": "hstar_346_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.680626392364502
+  },
+  {
+   "id": "hstar_347_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6803452968597412
+  },
+  {
+   "id": "hstar_348_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      12.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6803443431854248
+  },
+  {
+   "id": "hstar_349_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6788516044616699
+  },
+  {
+   "id": "hstar_350_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      78.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6801865100860596
+  },
+  {
+   "id": "hstar_351_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6898195743560791
+  },
+  {
+   "id": "hstar_352_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -55.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.688950777053833
+  },
+  {
+   "id": "hstar_353_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      12.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6799559593200684
+  },
+  {
+   "id": "hstar_354_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6822800636291504
+  },
+  {
+   "id": "hstar_355_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      80.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6802778244018555
+  },
+  {
+   "id": "hstar_356_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      105.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6938014030456543
+  },
+  {
+   "id": "hstar_357_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.679163932800293
+  },
+  {
+   "id": "hstar_358_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6787126064300537
+  },
+  {
+   "id": "hstar_359_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.591083288192749
+  },
+  {
+   "id": "hstar_360_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      68.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6813545227050781
+  },
+  {
+   "id": "hstar_361_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.679072380065918
+  },
+  {
+   "id": "hstar_362_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6882591247558594
+  },
+  {
+   "id": "hstar_363_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      115.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6864256858825684
+  },
+  {
+   "id": "hstar_364_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5912594795227051
+  },
+  {
+   "id": "hstar_365_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      140.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6930303573608398
+  },
+  {
+   "id": "hstar_366_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -128.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6905534267425537
+  },
+  {
+   "id": "hstar_367_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6784806251525879
+  },
+  {
+   "id": "hstar_368_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -105.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6900484561920166
+  },
+  {
+   "id": "hstar_369_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -75.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6882424354553223
+  },
+  {
+   "id": "hstar_370_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      75.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6776409149169922
+  },
+  {
+   "id": "hstar_371_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      82.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6789312362670898
+  },
+  {
+   "id": "hstar_372_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6778488159179688
+  },
+  {
+   "id": "hstar_373_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.5696005821228027
+  },
+  {
+   "id": "hstar_374_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6674144268035889
+  },
+  {
+   "id": "hstar_375_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      75.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6818397045135498
+  },
+  {
+   "id": "hstar_376_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6814026832580566
+  },
+  {
+   "id": "hstar_377_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      42.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6781005859375
+  },
+  {
+   "id": "hstar_378_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5876271724700928
+  },
+  {
+   "id": "hstar_379_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6834726333618164
+  },
+  {
+   "id": "hstar_380_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5770149230957031
+  },
+  {
+   "id": "hstar_381_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      58.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5943686962127686
+  },
+  {
+   "id": "hstar_382_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5921270847320557
+  },
+  {
+   "id": "hstar_383_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5913665294647217
+  },
+  {
+   "id": "hstar_384_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.602250337600708
+  },
+  {
+   "id": "hstar_385_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5899217128753662
+  },
+  {
+   "id": "hstar_386_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      63.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5889208316802979
+  },
+  {
+   "id": "hstar_387_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      87.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.589158296585083
+  },
+  {
+   "id": "hstar_388_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      95.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5880651473999023
+  },
+  {
+   "id": "hstar_389_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      85.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5887303352355957
+  },
+  {
+   "id": "hstar_390_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6010799407958984
+  },
+  {
+   "id": "hstar_391_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      89.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5926837921142578
+  },
+  {
+   "id": "hstar_392_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5893018245697021
+  },
+  {
+   "id": "hstar_393_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      73.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5904970169067383
+  },
+  {
+   "id": "hstar_394_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5778875350952148
+  },
+  {
+   "id": "hstar_395_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5911393165588379
+  },
+  {
+   "id": "hstar_396_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      89.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.590968132019043
+  },
+  {
+   "id": "hstar_397_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5890548229217529
+  },
+  {
+   "id": "hstar_398_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      25.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6011753082275391
+  },
+  {
+   "id": "hstar_399_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5778131484985352
+  },
+  {
+   "id": "hstar_400_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5798075199127197
+  },
+  {
+   "id": "hstar_401_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      85.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5886766910552979
+  },
+  {
+   "id": "hstar_402_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      63.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5891857147216797
+  },
+  {
+   "id": "hstar_403_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5896904468536377
+  },
+  {
+   "id": "hstar_404_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5896916389465332
+  },
+  {
+   "id": "hstar_405_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      72.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5896515846252441
+  },
+  {
+   "id": "hstar_405_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      65.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24724936485290527
+  },
+  {
+   "id": "hstar_406_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5843045711517334
+  },
+  {
+   "id": "hstar_407_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.4978199005126953
+  },
+  {
+   "id": "hstar_407_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.1564936637878418
+  },
+  {
+   "id": "hstar_407_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.23551082611083984
+  },
+  {
+   "id": "hstar_408_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -60.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6039955615997314
+  },
+  {
+   "id": "hstar_408_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24774932861328125
+  },
+  {
+   "id": "hstar_408_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.15543675422668457
+  },
+  {
+   "id": "hstar_409_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.49842214584350586
+  },
+  {
+   "id": "hstar_409_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24979829788208008
+  },
+  {
+   "id": "hstar_410_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      20.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6017951965332031
+  },
+  {
+   "id": "hstar_410_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      85.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24693942070007324
+  },
+  {
+   "id": "hstar_411_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      88.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5904734134674072
+  },
+  {
+   "id": "hstar_411_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -110.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.2704336643218994
+  },
+  {
+   "id": "hstar_411_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      165.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.25882768630981445
+  },
+  {
+   "id": "hstar_412_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.4982757568359375
+  },
+  {
+   "id": "hstar_412_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.23471426963806152
+  },
+  {
+   "id": "hstar_413_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.47382020950317383
+  },
+  {
+   "id": "hstar_414_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5954153537750244
+  },
+  {
+   "id": "hstar_415_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5899834632873535
+  },
+  {
+   "id": "hstar_415_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      89.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24700307846069336
+  },
+  {
+   "id": "hstar_415_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      102.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.2590186595916748
+  },
+  {
+   "id": "hstar_415_3",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.1334986686706543
+  },
+  {
+   "id": "hstar_416_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      15.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.589500904083252
+  },
+  {
+   "id": "hstar_416_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      65.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24794721603393555
+  },
+  {
+   "id": "hstar_416_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      90.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.23663020133972168
+  },
+  {
+   "id": "hstar_417_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5907833576202393
+  },
+  {
+   "id": "hstar_417_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      97.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24827122688293457
+  },
+  {
+   "id": "hstar_418_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      42.0,
+      -2.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5902054309844971
+  },
+  {
+   "id": "hstar_418_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      68.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24863886833190918
+  },
+  {
+   "id": "hstar_419_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.4982717037200928
+  },
+  {
+   "id": "hstar_419_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      78.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.247300386428833
+  },
+  {
+   "id": "hstar_419_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.1558678150177002
+  },
+  {
+   "id": "hstar_420_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5933904647827148
+  },
+  {
+   "id": "hstar_420_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.2466871738433838
+  },
+  {
+   "id": "hstar_420_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -33.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.2587263584136963
+  },
+  {
+   "id": "hstar_421_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -45.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6008718013763428
+  },
+  {
+   "id": "hstar_421_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.16123390197753906
+  },
+  {
+   "id": "hstar_422_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -23.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6003139019012451
+  },
+  {
+   "id": "hstar_422_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -122.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.25849151611328125
+  },
+  {
+   "id": "hstar_422_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      47.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24698185920715332
+  },
+  {
+   "id": "hstar_423_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      88.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5893399715423584
+  },
+  {
+   "id": "hstar_423_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      65.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      68.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      70.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      72.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      75.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      78.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      80.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      82.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      85.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      88.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      90.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      92.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      95.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      98.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      102.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      108.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      110.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      112.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      115.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      118.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 3.03878116607666
+  },
+  {
+   "id": "hstar_423_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.13344550132751465
+  },
+  {
+   "id": "hstar_423_3",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.15568280220031738
+  },
+  {
+   "id": "hstar_423_4",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      140.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.2588765621185303
+  },
+  {
+   "id": "hstar_423_5",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.23553967475891113
+  },
+  {
+   "id": "hstar_423_6",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.15570735931396484
+  },
+  {
+   "id": "hstar_424_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5984580516815186
+  },
+  {
+   "id": "hstar_425_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.60634446144104
+  },
+  {
+   "id": "hstar_425_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      97.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24734997749328613
+  },
+  {
+   "id": "hstar_426_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -75.0,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6109495162963867
+  },
+  {
+   "id": "hstar_426_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      45.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24643611907958984
+  },
+  {
+   "id": "hstar_427_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.4970865249633789
+  },
+  {
+   "id": "hstar_427_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      40.0,
+      -2.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24686098098754883
+  },
+  {
+   "id": "hstar_428_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.600456714630127
+  },
+  {
+   "id": "hstar_428_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.258075475692749
+  },
+  {
+   "id": "hstar_428_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.2463226318359375
+  },
+  {
+   "id": "hstar_429_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5813078880310059
+  },
+  {
+   "id": "hstar_429_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      45.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24642658233642578
+  },
+  {
+   "id": "hstar_430_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      175.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6008520126342773
+  },
+  {
+   "id": "hstar_430_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.13273358345031738
+  },
+  {
+   "id": "hstar_430_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.13226890563964844
+  },
+  {
+   "id": "hstar_431_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -60.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6104617118835449
+  },
+  {
+   "id": "hstar_432_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      85.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5888538360595703
+  },
+  {
+   "id": "hstar_432_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      85.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.23720502853393555
+  },
+  {
+   "id": "hstar_432_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -110.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.26928162574768066
+  },
+  {
+   "id": "hstar_433_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      98.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.594580888748169
+  },
+  {
+   "id": "hstar_433_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.15537023544311523
+  },
+  {
+   "id": "hstar_434_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      82.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5875275135040283
+  },
+  {
+   "id": "hstar_435_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -20.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5989668369293213
+  },
+  {
+   "id": "hstar_436_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      13.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5893044471740723
+  },
+  {
+   "id": "hstar_436_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.23569893836975098
+  },
+  {
+   "id": "hstar_436_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.23372340202331543
+  },
+  {
+   "id": "hstar_437_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -45.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6000397205352783
+  },
+  {
+   "id": "hstar_437_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      25.0,
+      -2.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24650239944458008
+  },
+  {
+   "id": "hstar_438_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      20.0,
+      -2.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5888376235961914
+  },
+  {
+   "id": "hstar_438_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24718117713928223
+  },
+  {
+   "id": "hstar_439_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      55.0,
+      -2.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5881805419921875
+  },
+  {
+   "id": "hstar_439_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.2582690715789795
+  },
+  {
+   "id": "hstar_439_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.23519611358642578
+  },
+  {
+   "id": "hstar_439_3",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.1550137996673584
+  },
+  {
+   "id": "hstar_439_4",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.1562345027923584
+  },
+  {
+   "id": "hstar_440_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -155.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6007280349731445
+  },
+  {
+   "id": "hstar_441_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      55.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      58.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      60.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      62.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      65.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      68.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      70.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      72.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      75.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      78.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      80.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      82.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      85.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      88.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      90.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      92.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      95.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      98.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      102.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      105.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      108.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 3.3801426887512207
+  },
+  {
+   "id": "hstar_441_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.15508389472961426
+  },
+  {
+   "id": "hstar_442_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6001787185668945
+  },
+  {
+   "id": "hstar_442_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      30.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.25830721855163574
+  },
+  {
+   "id": "hstar_442_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.2471752166748047
+  },
+  {
+   "id": "hstar_442_3",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      30.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24796795845031738
+  },
+  {
+   "id": "hstar_443_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5893163681030273
+  },
+  {
+   "id": "hstar_444_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      64.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5930373668670654
+  },
+  {
+   "id": "hstar_445_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5878722667694092
+  },
+  {
+   "id": "hstar_446_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      58.0,
+      -2.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5881917476654053
+  },
+  {
+   "id": "hstar_446_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -60.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.25745105743408203
+  },
+  {
+   "id": "hstar_447_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -90.0,
+      90.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5815765857696533
+  },
+  {
+   "id": "hstar_447_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      88.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.2462599277496338
+  },
+  {
+   "id": "hstar_448_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      72.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5885331630706787
+  },
+  {
+   "id": "hstar_449_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      88.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5876755714416504
+  },
+  {
+   "id": "hstar_449_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.2349846363067627
+  },
+  {
+   "id": "hstar_450_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6123590469360352
+  },
+  {
+   "id": "hstar_450_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      73.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24662995338439941
+  },
+  {
+   "id": "hstar_451_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      73.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5896859169006348
+  },
+  {
+   "id": "hstar_451_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -133.0,
+      90.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.2360243797302246
+  },
+  {
+   "id": "hstar_452_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      147.0,
+      -0.5,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5988900661468506
+  },
+  {
+   "id": "hstar_452_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      83.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24587154388427734
+  },
+  {
+   "id": "hstar_453_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "none",
+   "ok": false,
+   "targets": [],
+   "say": "",
+   "sec": 0.4972872734069824
+  },
+  {
+   "id": "hstar_453_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      175.0,
+      -0.5,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.25791239738464355
+  },
+  {
+   "id": "hstar_453_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      70.0,
+      -0.5,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24652886390686035
+  },
+  {
+   "id": "hstar_453_3",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      150.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.2577059268951416
+  },
+  {
+   "id": "hstar_454_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.6007380485534668
+  },
+  {
+   "id": "hstar_454_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.23497986793518066
+  },
+  {
+   "id": "hstar_454_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      67.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.25885581970214844
+  },
+  {
+   "id": "hstar_454_3",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      80.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.2462468147277832
+  },
+  {
+   "id": "hstar_455_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5886754989624023
+  },
+  {
+   "id": "hstar_455_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.2593061923980713
+  },
+  {
+   "id": "hstar_456_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      1.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5776395797729492
+  },
+  {
+   "id": "hstar_456_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.25923657417297363
+  },
+  {
+   "id": "hstar_456_2",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      25.0,
+      -1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.24710798263549805
+  },
+  {
+   "id": "hstar_456_3",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.259521484375
+  },
+  {
+   "id": "hstar_457_0",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      67.0,
+      -0.5,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.5891482830047607
+  },
+  {
+   "id": "hstar_457_1",
+   "type": "HOS",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": "",
+   "sec": 0.25748658180236816
+  }
+ ],
+ "sec_total": 0.0021305084228515625
+}

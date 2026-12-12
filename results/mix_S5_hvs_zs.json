@@ -1,0 +1,4974 @@
+{
+ "rows": [
+  {
+   "id": "s5_te_a11ff5b6-0fec-582a-b0bc-1ebc0e06d65c",
+   "type": "NONE",
+   "expect": "none",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_a2db5d3a-e8c8-525f-83dc-5a158edbd623_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_3a57d60b-3b10-5a41-826a-138a57a73690",
+   "type": "NONE",
+   "expect": "none",
+   "status": "invalid",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_91139dcd-6b60-57c1-9139-75015c4f6f33_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_a4a25fad-3d7f-5b5b-8b5a-343673613366",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_3c843ff9-b5e2-5e52-97e1-877e72b78cf1_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_2b89c850-eaf0-5745-8b59-0213c38e73c8",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_114982c6-8321-5cfa-8a1d-876d9380244c_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_af78d2d8-2c00-540c-b4df-6b5e338becb3",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_df6f9491-91b9-54d2-be86-3cc100064981_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_f6cb9332-9f8e-5d64-add1-a38a07f359e8",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_d21e11bc-4fe2-53ed-b3b7-17fd0e411173_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_963c8bdb-3944-5a9c-aa14-813b0587721c",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      90.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_4afb7591-98b5-5169-987a-fe821d42b1c6_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_628a6326-6800-55fe-b290-9c2b6733482a",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_8a5bbe14-325d-521f-bf20-cb4bb5256d4a_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_af237a61-7800-5c71-92f5-e805059c75e4",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_6e431fa7-02b8-5d4f-bbd7-32bba032779e_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_ea2543ba-4816-57f3-87a9-7b114612e202",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_379bc282-d371-592e-865d-2bc4ae299f56_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_3281d7bc-78da-5738-b873-95d86dfddc63",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_805bcd8d-533f-52f4-8447-a267558fb86f_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "ask",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_05c8f5e7-80fb-56f4-9a19-e2d922371de4",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_1fabe58f-48d1-5b5b-b0b7-2d68000549e4_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      90.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_ef377862-01d4-53ea-8214-63e89e889b87",
+   "type": "NONE",
+   "expect": "none",
+   "status": "invalid",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_f09d0f9c-9dae-5d05-8218-8b2154375180_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_2db7e64a-d253-58d4-9e88-c725b8591411",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_a533f48a-fc59-54db-9743-3c057f9e102f_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -90.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_75ebe4a9-2590-5d6d-882f-9394756b633e",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_0a2412a6-8911-5364-b91a-60e0f94dec5b_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_b2922a5b-8c3b-509e-8a09-ccea2a3b0847",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_81a8f39a-8143-5dca-b525-a4e43daddc91_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_962acbed-05ca-5d78-80dc-b524e4b14332",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_81cd7e59-e290-5d5e-9bee-e064e6cf0075_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_eb1a856f-7a9a-5abd-ab0c-9cca192f7a76_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_8607dda2-9133-5661-abce-9340bfb080ba",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      90.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_6f9c3a27-24df-5f40-b9ac-be5e57ae3268_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_9071c8a1-552c-574a-8b82-5df65127ab88",
+   "type": "NONE",
+   "expect": "none",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_52f20d90-ff68-5bb5-ac3e-f56acad9186f_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_c83549ec-9215-5a5e-b29d-c83e27d199c9",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_6cb058ae-1fac-58e5-b1b0-15416db26e00_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_a6fff242-402b-53ff-b961-f1761976999a",
+   "type": "NONE",
+   "expect": "none",
+   "status": "none",
+   "ok": true,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_6922fafc-26ec-51b1-bbe2-c4cabc3d00c2_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_9eed0b88-3751-5cd0-8bee-87b7cc1fbbc7_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_7da115c8-e86b-5817-a7de-0ec5d7990c8c",
+   "type": "NONE",
+   "expect": "none",
+   "status": "invalid",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_8d1a079c-5387-5142-8e4b-e5824f4b264a_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "invalid",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_6f19cd75-10bf-58bc-920c-3c09549a0580",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_7f69bba4-4e4d-530d-bd8b-5aa94d6ad106_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      15.0,
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_096d3458-1e74-5642-aadc-e88dc8ebc60e",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_1a35922e-d936-5705-bf82-b9382b5c2703_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_26a78551-8e6b-56b3-8652-e19b199b429c",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_07976e46-39f6-5415-9367-b02e592c523c_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_1704bd64-2039-521e-b788-9dee08741f20",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_6e4f59a8-9fae-5f93-9b39-3d2c4ba1feef_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_e0455375-d42f-5fd1-822d-86b3539f0e2e",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_f7ca880f-b28d-5032-adc4-5f5e4282ca0a_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_2e65d95f-3fce-5e4f-a727-a35567dc5f13",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_f6fe230f-00ad-561c-8c0c-1f6b01d32a03_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_1c80c590-a54a-5b70-b326-c5c553b8fb1a",
+   "type": "NONE",
+   "expect": "none",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_7c09c224-7c1b-52e6-b36a-7a34ad69bdc9",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_9ac4c484-a139-5728-ad0a-9474c24a4aa9_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_8967559d-953e-5a3f-8b79-8a02a01e132c",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_4a6e3972-276d-5f49-af31-a5fd8d0d3ac1_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_81afd420-c733-57b2-96b2-c22d0b745052",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_ef624bc1-4ff8-5082-91ca-4142fe6ee15c_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_fe429bf5-a1bb-597f-bcdb-01737e83dafc",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_911d4eb7-0fe4-535e-a607-4c4bde72bebf_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_462d9f4a-7946-5dde-b5e3-b4a1135a323d",
+   "type": "NONE",
+   "expect": "none",
+   "status": "none",
+   "ok": true,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_a372a47b-08b2-5054-b3f8-22c3b0531737_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_8414455f-d6f7-5517-9728-d3c31bd4bb14",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_ec3a532d-8305-519e-a434-189576e8ff68_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_b4c1b4e0-32cf-5608-811a-c2ec8adafe03",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_be6a197d-7596-5757-8c3b-641559cdc8d7_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_84860343-8778-50bb-a620-e08a918e127a",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_a67d504f-78d1-5462-8266-c97cf6270c9c_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_aa16eb6b-cb79-5394-8852-13679a60a661",
+   "type": "NONE",
+   "expect": "none",
+   "status": "invalid",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_a3c0009e-f4c4-562f-8c45-3b19b346f63c",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_4a2b0e7c-3084-534b-956a-9a3167e82869",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_be0a06e6-fe06-56c3-ab29-e651ce272f35_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      20.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_b16584c0-6d90-5433-b73d-0c38ea762240",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_9a51b93d-34a3-5aaf-a6c6-216c233f1e63_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_e1eee8c4-66d8-5e34-8d27-ae060800bf35",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_202e065c-2a67-5aa3-a713-71d217efd37f_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      160.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_4736e200-d8d4-5268-8b81-bfa1dcb2e8cc_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_1876572b-a4e8-5603-88fe-541179284288",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_be1822a2-2042-52a5-9409-0ad1047cc3a3_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_09dd13f9-a7e2-5780-8ae9-debd5b347a01",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_2def764a-cc27-55ca-ac13-c419652aaecd_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_bc11072d-5adb-52fe-9890-719ac6519116",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_89b7f50d-6812-5876-b110-eb7f76f24070_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_c0f72698-0367-5fb4-a397-6a864db0173f",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_0f384161-4d98-5341-a030-72ce2e76d369_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "invalid",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_423a4ed7-0fe2-5699-a606-500191afad22",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_34e24fd1-7145-5810-87f2-35be125cc6dc_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_97d491ba-630c-5952-8e9e-1605370683d7",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_cf9614ee-9028-5b5e-b800-47474f7ba9e2",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_d4fd7e8d-b2c0-5853-a5c0-8647bc72c4ac_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      20.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_bda8e90e-166f-5b79-a169-6747fcf22581",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_1357620f-9d6e-50e4-8ac9-0f70e4432df5_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_b5949494-94b5-5b65-a986-5982f99a9801",
+   "type": "NONE",
+   "expect": "none",
+   "status": "ask",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_e5e13042-bdbe-505b-9b96-24dc91573ffa",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_2d599082-91fb-5901-b45f-b93919e6f249_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_f9b999b2-4b62-5afd-81b0-9519bde41219",
+   "type": "NONE",
+   "expect": "none",
+   "status": "invalid",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_1687502f-0b94-56f4-b1df-ef01d9c10d70_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_83e30f59-f972-5c20-ba9d-58666e7709cd",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_5c81d949-b18c-5741-a953-f406a64f552f_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_324ed57c-480d-5cd6-be94-1978c1484c89",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_6a4b9c80-9a21-5445-bdff-f38d8e18e82d_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_899a351a-0c5c-50ab-b992-755ddb58101d",
+   "type": "NONE",
+   "expect": "none",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_ef80be80-dc24-5a84-841d-660459206018_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_e1e05667-2b31-5108-ab52-ae0afaa99396",
+   "type": "NONE",
+   "expect": "none",
+   "status": "invalid",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_6e26ee0c-b65a-55ed-bd19-b2697170d73f",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_dab6276c-2343-5fa9-bba8-8cd71e028336_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_42cad734-77a6-5946-be8b-037bbeb215c8",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_ffcf2bf3-0e88-5d0e-83f9-a24104289871_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      150.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_b0fd2d75-87d7-550f-811b-64ad214fea6f",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_50eac984-e688-52e1-8761-e91b858da6c3_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_f47862e7-cdb7-52d3-9fee-c439312dc89f",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_9d668ffd-74f7-58de-b36c-91fdb71da753_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_d0a8fc49-55d1-5de8-891c-add2cec5ebf5",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_d5d9af08-c506-5ac1-8d04-c3c75859e2e0_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_4206161d-9b14-57fc-8d53-9b0f16180067",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_86139af0-356a-5ed6-a66d-18f9dfad7947_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      75.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_b636154d-1298-5db9-96a9-26d0be8eb6ce",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_104ba915-3a07-5532-8a6d-332ac09e5303_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_0cffda66-92d2-5d13-ab4a-9b500c149e28",
+   "type": "NONE",
+   "expect": "none",
+   "status": "none",
+   "ok": true,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_f3d4777f-4819-5ee7-80cc-ce1ecfa62af9_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "invalid",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_7d25b0c6-c2a9-5c9e-a7f5-da0e8b168b2a",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_61df573c-a989-58dc-8184-c479111e8d38_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -10.0,
+      5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_cb28c6ca-2695-5ad8-8761-dc4cb5413ff9",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_1bd54d84-363b-571a-9524-4f802735e37b_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_767157d6-e96e-5138-8d37-0a906c1ec771",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_01064833-ee45-5748-9440-a79f180cb14b_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_d2e425b8-1011-5c7f-81c8-4000f1249635",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_c7fc10aa-326c-5e7b-9b10-3dc214ae8fca_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_ee0f7bf9-8eda-54cd-9e17-cb4eaf5efe89",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_813c9260-b085-5e91-803b-83657c58ca87_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_100365bf-a43f-5d1b-9ccb-a9f8f929719a",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_dc40c67b-165f-5081-b7a1-babaf3c1cbbf_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      110.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_e56dce00-91d0-546c-a7f4-d36bfd6b3bee",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_3b66419b-19d1-5d4a-87ff-a26ca7fba9b2_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_e54f4a3b-890e-5893-81a0-1069ca6d3ee5",
+   "type": "NONE",
+   "expect": "none",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_121c1f9c-a636-5fd6-84a6-1dc3afd49295_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_bf7b1476-0a8b-5577-912b-fd8c4b0b6f6c",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_2462ccf2-0010-5efb-bbde-04ab6db5bf51_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -30.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_1c46a605-54cb-545c-b451-9a0f2f014570",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_bdc2877c-9922-51bd-877e-390a63a7a8a5_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      35.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_02d59a1d-8b14-5acc-8511-670c41a5021a",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_c5dccd2d-ab13-5fc2-989e-84aee85aa954_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_f723eec1-401d-5456-a0f7-440f8e4a7bf3",
+   "type": "NONE",
+   "expect": "none",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_38a2c32c-c984-5cb0-bb04-ad05e7797869_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "ask",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_46c74301-cfdf-5812-8880-00efb81f5280",
+   "type": "NONE",
+   "expect": "none",
+   "status": "ask",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_ee7f341b-1f56-5381-960c-35653e6ea704",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -30.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_ed381718-9d06-569d-96e7-3e54cd227f20",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_4bc86c32-0456-5ff8-af60-1c0350ad03c3_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_82cc3089-dcde-5281-a5f3-b12f8587bf0b",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      90.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_3fc0490e-5d7a-5434-a413-aef6f25f2b91_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "invalid",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_87046e2e-8b46-5f03-8bee-9a0dcee5dd77",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_5f5339ad-01b3-54af-8f56-b9b74c7bac7e_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      110.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_7edbcde2-dcc1-5801-a90d-4fb7cb4556fa",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_2c501f19-28a1-5225-888c-ad8530f17053_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_c9ee1b08-10f0-53e4-a14d-8123abdced25",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_bc1db84a-0556-5d7e-aa38-d1952dc3021c_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_efa524fb-93a5-5ff4-b8ac-72a5e7df6446",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      -30.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_af50fa98-be2c-56bd-9092-a547d6b1e4f4_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_36c06afe-155e-5c30-a9a3-67b80ef1eb75",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_59e464c7-3fb4-5ccd-8d54-8d91d84d7723_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_184a3478-0d8d-5a8b-bde7-e015af42115c",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_b6c2bdf6-23b1-56f2-be42-fd5b2104215b_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_bb06f607-63b4-5fed-9677-aa2e133bac6c",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_2db6e961-8a98-52be-90d3-5e525f98ca25_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_443f97e4-db0f-5129-af47-1c2a36cae39f",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_27f16114-c88b-5c00-85df-020513bfd2c6",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_5f9d62db-a246-5ca3-8bb1-b42bee7a14af_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_86cdf8d7-ef3e-591a-ba5b-03f6cbb84748",
+   "type": "NONE",
+   "expect": "none",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_90246312-35e6-50e6-a22f-c67a121fa77a_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_ed40696f-4844-5f78-94f0-f70ba9528bc8_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_6f3cf5e5-45b3-51b7-b8c2-ec3909ec179f",
+   "type": "NONE",
+   "expect": "none",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_a5f4f7b3-6b68-5ec8-8402-1840cd50dfb8",
+   "type": "NONE",
+   "expect": "none",
+   "status": "ask",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_5efa6bec-2188-50ef-be70-ff9c151b0971_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      150.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_d0620ef6-6c7e-5cff-b6db-9c6e1da1d6d5",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_4e57a414-3efd-5dd5-8099-706c7310607f_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      20.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_a6e3a469-27df-521b-b0f1-289794120838",
+   "type": "NONE",
+   "expect": "none",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_cb7323ba-2b62-55f2-876d-3eda3023c79a_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_a1e876df-15ef-5af1-81b3-cfce95aecdc0",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_203f303d-7ef8-5d09-a47d-b5d931563f83_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      90.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_103ae869-2e3d-574f-9b60-bdb5e1d64357",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_4bc266df-72b1-5317-b3f6-8e5e578fe89e_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_046e8511-4723-52de-ab0e-b3fdc9ba1103",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_877f12b3-6611-5c0b-b1e2-52343427a5dd_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_f761e858-4853-50e6-92e9-9509fc7d946c_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_4d036416-2f88-5079-8192-59a6845139c6",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_c759455d-198e-54d7-bf36-e822aec7b608_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_8cd96af2-2e14-5bfe-abc9-9c30a4099971",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_8dcccaf5-0c00-55b7-9203-ccfdc805f167_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_ebeb1617-faa5-5696-8d82-682d80c1fe7a",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_10d527cd-be93-53cf-91fe-ec57089bb2dd_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      30.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_f92d3aa2-a193-5056-b187-aa8cf9baa8f7",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_0907bad6-42f8-5cdf-b7d1-f6da2924959a_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      -10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_1ac70ae0-4536-55b3-8e95-e99ad8592493",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_824cbd6c-fb73-594a-97ae-b6d37cf75981_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "invalid",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_ee9f70de-665d-5c8e-ba25-47389a7ef0b3",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_534bef72-57c2-5f75-a10d-cf49df31fb10_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": true,
+   "targets": [
+    {
+     "bfov": [
+      90.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_b10ea6b7-0fda-576d-b5f0-c2a7c471daf0",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_e8f68ede-fc28-5bc4-baa7-3730e6f07caa_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      90.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_b73ae60e-aaf5-53b8-abf6-59c7050232c5",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_fdcdcac8-1231-5408-a1ff-b12d2af39559_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      20.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_9d029cc2-fdea-52ae-adbe-321ca6449c8d",
+   "type": "NONE",
+   "expect": "none",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_bf2e7537-5184-5d0c-bebc-da46bd843fc9_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "invalid",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_b8f5f1c0-a5b7-52dd-be42-40fb71e81667",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_4deb8e63-0060-55f2-b009-4e5b67d97e0e_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_08f15cfa-7db4-5c04-b282-e2ceb2437a16_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      -5.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_f514f683-12c1-5443-808e-0265c2e38296",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_88ca3f62-bd14-5223-9cc6-6ced2ed2d8ad_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_27221f7d-97ca-5491-a2e1-cb19d911bcbd_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_eba2d34d-2203-55ff-928c-729afb7b772e",
+   "type": "NONE",
+   "expect": "none",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_414bacdb-3fb9-5809-b2f3-fd229d2dc0d0_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_204b3302-a297-5ad7-9f8e-6fee9d3d224e",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_d99e9b1b-fd4e-540a-ba46-67fbe20ec0b0_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_0d462af7-9c87-53e6-a549-68e2ab109fd3_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_0826c3d3-fff1-5d56-b252-063673100a60",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_1b0eb4c5-0d78-5bab-9c6d-d1bf8b4a7663_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_743e6daf-96fa-53a4-8147-1a1809259235",
+   "type": "NONE",
+   "expect": "none",
+   "status": "ask",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_48bb27e0-9c60-5177-a285-ce2d9d83059c",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_13184992-8492-506c-b5c1-60f2550f41e4_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_7806abb9-a686-5c03-9f02-5ecb5a6e5091",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_2a4271a6-6952-58e3-b0da-c8af23e09232_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -40.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_9e8b396a-63dd-56e4-974e-a1dafc814d6e",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_d781d0a4-1260-5a4b-8daa-1538126b525d_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      120.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_e9bc6e52-1459-5c20-aed2-8f3db0056aff_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      90.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_5ba6741e-2bde-5d53-8741-929050c7aff4",
+   "type": "NONE",
+   "expect": "none",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_683862df-365f-5d01-a616-9157b8db13b0_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -90.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_65a18f70-f8e0-5606-a354-d932f76067c2",
+   "type": "NONE",
+   "expect": "none",
+   "status": "invalid",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_76edc5c3-6ebd-5ef2-a8df-fd15ddf1e3ea_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_66d32de0-1f86-566b-80ee-7d2c9f6219cd",
+   "type": "NONE",
+   "expect": "none",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_5bf57548-fd49-5c67-950b-862a447504c1_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_4661c11a-a084-58b3-a69b-42e97963e494",
+   "type": "NONE",
+   "expect": "none",
+   "status": "invalid",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_0643bfbc-eb4c-5d14-940f-bade32f9bed5_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_b9c679fb-1797-59b6-9845-01da1f298da3_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_a0d12be1-b458-597a-9788-18c05e4dc6bf",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_351d2cef-7fa6-5270-a3c4-a11238b61780_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_e2b66052-eb17-5b76-a231-90c600a6f6d7",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_b4afda36-c060-50f1-86a7-5508bb81df50_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_ae5e3ff7-d2fb-52d2-b272-f4e4ead0473a",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_e4b8143f-b5a5-5d36-8b6a-3d9179b11163_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_dd4e0bba-be07-5de3-b952-c77630fc27dd",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_2a6273f2-7694-52b8-9159-6de4931d574b",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_cb76ae4e-fa10-574c-a3b0-1e8b07298a40_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "ask",
+   "ok": false,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_d8d40d7e-ce7c-5b85-8d37-0372520c4f01",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_5d60fedc-3ee3-5a56-a35c-9fb36fd426d6_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_af115d62-fe34-583d-bed5-ed16dae25ca6",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_04de095a-95ca-5294-8494-816f3915bfab_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_ed261f52-c406-5a08-9db1-73c8478c44d4_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_165ee7fe-11ae-56c6-b707-464097d408d1",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_ccdea626-5220-5665-b9e6-8d8ebe9f344f_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      70.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_7abf3e2c-f3c8-5385-a74c-d945747336d9",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_47d26e0d-cc3e-562b-9845-291e8cbc7b59_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_0b93205b-793a-52ad-8ae8-a4c0ab68f2eb",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_8cc4f0b0-ddad-5ef3-a4b6-d35945fceae4_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_64c07534-d982-517c-9e4f-a51e3922a8d0",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_2c92ed52-3441-5d66-b9cc-da629bbb5182_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_e5b78f1c-efbe-586e-bcdb-c16dcc43bb2a",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_a71391d5-4dbf-5252-8c98-845cc0c7ed8b_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      10.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_d26f2f2a-b43b-57ba-8553-10d73510b6c1",
+   "type": "NONE",
+   "expect": "none",
+   "status": "none",
+   "ok": true,
+   "targets": [],
+   "say": ""
+  },
+  {
+   "id": "s5_te_00644337-d39e-530d-b59c-c3f922397af0_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_3cc95097-65b6-53f2-9080-067c8ffe3724",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_87e8d902-4b84-5188-b688-c490b6066a88_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_434b4c3e-1e11-5811-8d9a-87ad9b760c31",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_de607453-8c56-5e19-bc7c-d8d60fa648dc_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_998004f0-77dc-5f9f-ba86-a3dffef80243",
+   "type": "NONE",
+   "expect": "none",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_0662398a-861b-5a30-9b4a-32ba7c4514bc_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_f57ad1ca-77e2-5706-9763-db2387572494",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_adfbea7e-690f-5630-b447-e28330770ef4_p",
+   "type": "PRESENT",
+   "expect": "all",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_f30bfa5d-7391-5d3c-bb50-4609042270f5",
+   "type": "NONE",
+   "expect": "none",
+   "status": "all",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_de26afb1-34ee-514d-8854-4c9c74274279_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_a6572805-77cc-56b7-8da4-f1a1c1134d56",
+   "type": "NONE",
+   "expect": "none",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  },
+  {
+   "id": "s5_te_408f4dff-8e27-55f6-8682-50f351aa1885_p",
+   "type": "PRESENT",
+   "expect": "one",
+   "status": "one",
+   "ok": false,
+   "targets": [
+    {
+     "bfov": [
+      -180.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "say": ""
+  }
+ ],
+ "sec_total": 0.0008800029754638672
+}

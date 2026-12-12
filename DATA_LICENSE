@@ -1,0 +1,7 @@
+The PanoMix annotations (mix/*.jsonl, mix/suites/, mix/review/) and the predictions
+(results/) are released under the Creative Commons Attribution-NonCommercial 4.0
+International licence (CC BY-NC 4.0): https://creativecommons.org/licenses/by-nc/4.0/
+
+They are derived from APRS, EAGLE-360, PanoSpace-Bench, H*Bench, PANDORA and the
+PanoWorld data. No images are included; the images and the original labels remain
+under the licences of those datasets.

@@ -1,0 +1,32 @@
+# Verifier v2 (25/10): như train/lf_verify.yaml, đầu vào thêm ảnh toàn cảnh 768x384 có khung đánh số + tile 320 px, đáp án có
+# "ALL: i,j". max_steps / save_steps do train/run_verify_v2.sh tính từ ngân sách GPU-giờ (detector + verifier <= ~9,4 giờ).
+model_name_or_path: Qwen/Qwen3-VL-4B-Instruct
+template: qwen3_vl_nothink
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_rank: 16
+lora_target: all
+freeze_vision_tower: true
+dataset_dir: train/verify_v2
+media_dir: .
+dataset: verify_train
+image_max_pixels: 294912  # 768x384 (ảnh toàn cảnh), tile 320x320 không bị phóng
+cutoff_len: 4096
+preprocessing_num_workers: 8
+dataloader_num_workers: 4
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+gradient_checkpointing: true
+learning_rate: 1.0e-4
+lr_scheduler_type: cosine
+warmup_ratio: 0.03
+num_train_epochs: 1.0
+bf16: true
+seed: 0
+logging_steps: 20
+save_strategy: steps
+save_steps: 500
+save_only_model: true
+output_dir: train/ckpt/qwen_verify_v2_lora
+report_to: none

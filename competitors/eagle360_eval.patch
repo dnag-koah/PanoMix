@@ -1,0 +1,70 @@
+diff --git a/eval.py b/eval.py
+index 5512fae..9a552ed 100644
+--- a/eval.py
++++ b/eval.py
+@@ -140,6 +140,7 @@ For the function call, return a json object with function name and arguments wit
+ # Response Format
+ - If you need to use a tool: <think>...</think> <tool_call>...</tool_call> (STOP HERE, wait for tool result)
+ - After receiving the tool result and ready to answer: <think>...</think> <answer>...</answer>
++- Inside <answer></answer>, give the target direction with azimuth as yaw and elevation as pitch (same convention as the tool), using exactly one of: (yaw, pitch) for the single matching object; ALL: (yaw1, pitch1); (yaw2, pitch2) when the command asks for every instance; ASK when several different objects match and the command does not say which one; NONE when no such object is in the image.
+ 
+ You MUST provide an answer within the prescribed MAX_TURN of conversations! The MAX_TURN of conversations is 6.
+ 
+@@ -154,8 +155,8 @@ CONTINUATION_PROMPT_TEMPLATE = (
+ FINAL_TURN_PROMPT_TEMPLATE = (
+     "Turn {turn} [FINAL TURN - {turn}/6]: You have reached the maximum number of turns. "
+     "You MUST provide your final answer RIGHT NOW. Do NOT call any more tools. "
+-    "Respond ONLY with: <think>your reasoning</think> <answer>The object is located at:\n"
+-    "- Azimuth: X°\n- Elevation: Y°</answer>"
++    "Respond ONLY with: <think>your reasoning</think> <answer>YOUR ANSWER</answer>\n"
++    "Angles are in degrees: yaw is 0 at the centre of the equirectangular image (the robot's forward direction), positive to the right, in [-180, 180); pitch is positive upward. Answer with exactly one of these four forms and nothing else:\n1. (yaw, pitch) - the direction of the single object that matches the command, e.g. (35.0, -5.0);\n2. ALL: (yaw1, pitch1); (yaw2, pitch2) - when the command asks for every instance, list the direction of each;\n3. ASK - when several different objects match and the command does not say which one;\n4. NONE - when no such object is in the image."
+ )
+ 
+ SFT_BFOV_BASELINE = 43.0
+@@ -302,9 +303,12 @@ def run_eval(model_path, test_file, pano_dir, n_samples=None, max_tokens=512):
+ 
+     llm = LLM(
+         model=model_path,
+-        max_model_len=25000,
++        max_model_len=12288,  # ViPanoSeek: 25000 không vừa KV trên 16 GB; 1 lượt <= 8 bước x (ảnh 512px ~256 token + <=512 token) + panorama
+         dtype="bfloat16",
+-        gpu_memory_utilization=0.80,
++        gpu_memory_utilization=0.88,  # ViPanoSeek: GPU 16 GB; 0.80 thiếu KV, 0.94 hết bộ nhớ lúc chạy (câu 175/2039, 21/10)
++        kv_cache_dtype="fp8",  # ViPanoSeek: để giữ max_model_len 12288 (prompt thật lớn nhất ~10.5k token) ở mức 0.88
++        max_num_seqs=1,  # ViPanoSeek: eval.py sinh từng mẫu; bớt đỉnh bộ nhớ lúc vLLM chạy thử (mặc định 256)
++        enable_chunked_prefill=True, max_num_batched_tokens=4096,  # ViPanoSeek: prefill prompt ~10k token một lần vượt bộ nhớ (OOM ở masked_scatter, 21/10); chia nhỏ, không đổi kết quả
+         enforce_eager=True,
+         limit_mm_per_prompt={"image": 10, "panoramic_image": 1},
+     )
+@@ -400,7 +404,14 @@ def run_eval(model_path, test_file, pano_dir, n_samples=None, max_tokens=512):
+ 
+         for turn in range(MAX_TOOL_CALLS + 1):
+             vllm_in  = build_vllm_input(processor, messages, pano_pil, proj_pils)
+-            out      = llm.generate([vllm_in], sampling_params)
++            try:
++                out  = llm.generate([vllm_in], sampling_params)
++            except ValueError as e:  # ViPanoSeek: max_model_len 12288 trên GPU 16 GB; lượt dài hơn -> không có đáp án, chạy tiếp
++                if "longer than the maximum model length" not in str(e):
++                    raise
++                print(f"    t{turn+1}: PROMPT_TOO_LONG ({e})"[:160], flush=True)
++                all_responses.append("PROMPT_TOO_LONG")
++                break
+             response = out[0].outputs[0].text.strip()
+             all_responses.append(response)
+ 
+@@ -508,6 +519,7 @@ def run_eval(model_path, test_file, pano_dir, n_samples=None, max_tokens=512):
+                 'dist': dist, 'in_bfov': in_bfov,
+                 'turns': len(all_responses),
+                 'tool_calls': tool_call_count,
++                'id': item['id'], 'responses': all_responses,
+             })
+         else:
+             failed += 1
+@@ -523,6 +535,7 @@ def run_eval(model_path, test_file, pano_dir, n_samples=None, max_tokens=512):
+                 'dist': None, 'in_bfov': False,
+                 'turns': len(all_responses),
+                 'tool_calls': tool_call_count,
++                'id': item['id'], 'responses': all_responses,
+             })
+ 
+         for k, d in enumerate(sample_step_dists):
